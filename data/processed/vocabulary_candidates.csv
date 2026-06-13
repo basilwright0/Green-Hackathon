@@ -1,0 +1,687 @@
+normalized_name,global_doc_freq,n_cuisines_top,top_cuisines
+salt,18249,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+garlic,16400,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+onions,8206,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+olive oil,7971,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+black pepper,7766,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+water,7457,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+sugar,6435,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+eggs,6431,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+pepper,5368,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+butter,5119,17,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;mexican;moroccan;russian;southern_us;spanish
+all-purpose flour,4632,18,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish
+vegetable oil,4385,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+green onions,3534,17,brazilian;cajun_creole;chinese;filipino;french;greek;irish;italian;jamaican;japanese;korean;mexican;russian;southern_us;spanish;thai;vietnamese
+tomatoes,3448,17,brazilian;cajun_creole;filipino;french;greek;indian;irish;italian;jamaican;japanese;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+soy sauce,3296,7,chinese;filipino;jamaican;japanese;korean;thai;vietnamese
+kosher salt,3113,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+carrots,3066,20,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+unsalted butter,2782,14,brazilian;british;cajun_creole;french;greek;indian;irish;italian;jamaican;mexican;moroccan;russian;southern_us;spanish
+extra-virgin olive oil,2747,11,brazilian;british;cajun_creole;french;greek;irish;italian;mexican;moroccan;southern_us;spanish
+ground cumin,2747,9,brazilian;cajun_creole;greek;indian;jamaican;mexican;moroccan;spanish;thai
+parmesan cheese,2502,6,brazilian;cajun_creole;french;greek;italian;southern_us
+milk,2265,15,brazilian;british;cajun_creole;filipino;french;greek;indian;irish;italian;jamaican;japanese;mexican;russian;southern_us;spanish
+cilantro,2116,10,brazilian;chinese;filipino;indian;japanese;mexican;moroccan;spanish;thai;vietnamese
+fresh ginger,2078,10,brazilian;chinese;filipino;indian;jamaican;japanese;korean;moroccan;thai;vietnamese
+shrimp,2057,16,brazilian;cajun_creole;chinese;filipino;french;greek;indian;italian;jamaican;japanese;korean;mexican;southern_us;spanish;thai;vietnamese
+chili powder,2036,8,cajun_creole;indian;jamaican;japanese;korean;mexican;southern_us;thai
+oil,1971,15,brazilian;british;cajun_creole;chinese;filipino;indian;jamaican;japanese;korean;mexican;russian;southern_us;spanish;thai;vietnamese
+red bell pepper,1946,17,brazilian;cajun_creole;chinese;filipino;french;greek;indian;italian;jamaican;japanese;korean;mexican;moroccan;southern_us;spanish;thai;vietnamese
+ginger,1943,9,chinese;filipino;indian;jamaican;japanese;korean;moroccan;thai;vietnamese
+celery,1922,13,british;cajun_creole;chinese;filipino;french;greek;irish;italian;jamaican;moroccan;russian;southern_us;spanish
+purple onion,1896,14,cajun_creole;filipino;french;greek;indian;italian;jamaican;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+scallions,1891,15,brazilian;cajun_creole;chinese;filipino;greek;irish;jamaican;japanese;korean;mexican;russian;southern_us;spanish;thai;vietnamese
+onion,1886,14,brazilian;cajun_creole;filipino;french;greek;indian;irish;italian;jamaican;mexican;moroccan;russian;southern_us;spanish
+bay leaves,1866,16,brazilian;british;cajun_creole;filipino;french;greek;indian;irish;italian;jamaican;japanese;mexican;moroccan;russian;southern_us;spanish
+sesame oil,1773,6,chinese;filipino;japanese;korean;thai;vietnamese
+corn starch,1757,13,brazilian;british;cajun_creole;chinese;filipino;french;irish;jamaican;japanese;korean;southern_us;thai;vietnamese
+baking powder,1738,14,brazilian;british;cajun_creole;chinese;filipino;french;greek;irish;italian;jamaican;japanese;mexican;russian;southern_us
+jalapeno chilies,1730,11,brazilian;cajun_creole;filipino;indian;jamaican;korean;mexican;southern_us;spanish;thai;vietnamese
+dried oregano,1706,6,brazilian;cajun_creole;greek;italian;mexican;spanish
+cilantro fresh,1698,8,brazilian;chinese;indian;mexican;moroccan;spanish;thai;vietnamese
+fresh parsley,1685,11,brazilian;british;cajun_creole;french;greek;irish;italian;moroccan;russian;southern_us;spanish
+fresh lemon juice,1679,13,brazilian;british;cajun_creole;french;greek;indian;irish;italian;japanese;moroccan;russian;southern_us;spanish
+diced tomatoes,1626,11,brazilian;cajun_creole;french;greek;indian;italian;mexican;moroccan;russian;southern_us;spanish
+brown sugar,1592,13,brazilian;british;cajun_creole;chinese;filipino;irish;jamaican;japanese;korean;mexican;southern_us;thai;vietnamese
+chicken broth,1554,14,brazilian;cajun_creole;chinese;filipino;french;greek;irish;italian;mexican;moroccan;russian;southern_us;spanish;thai
+sour cream,1538,5,british;irish;mexican;russian;southern_us
+cayenne pepper,1523,13,brazilian;british;cajun_creole;greek;indian;irish;jamaican;japanese;mexican;moroccan;southern_us;spanish;thai
+green bell pepper,1495,11,brazilian;cajun_creole;chinese;filipino;greek;italian;jamaican;mexican;russian;southern_us;spanish
+shallots,1495,14,british;chinese;filipino;french;greek;irish;italian;japanese;moroccan;russian;southern_us;spanish;thai;vietnamese
+cooking spray,1490,14,cajun_creole;french;greek;indian;irish;italian;jamaican;korean;mexican;moroccan;southern_us;spanish;thai;vietnamese
+garlic powder,1442,9,cajun_creole;chinese;filipino;greek;irish;italian;jamaican;mexican;southern_us
+lime,1439,7,brazilian;filipino;indian;jamaican;mexican;thai;vietnamese
+flour,1424,17,brazilian;british;cajun_creole;chinese;filipino;french;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish
+lemon juice,1394,15,brazilian;british;cajun_creole;chinese;filipino;french;greek;indian;irish;italian;japanese;moroccan;russian;southern_us;spanish
+fresh lime juice,1368,8,brazilian;indian;jamaican;japanese;mexican;spanish;thai;vietnamese
+honey,1299,16,brazilian;chinese;filipino;french;greek;irish;italian;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+chicken,1298,15,cajun_creole;chinese;filipino;french;greek;indian;jamaican;japanese;korean;mexican;moroccan;southern_us;spanish;thai;vietnamese
+vanilla extract,1298,12,brazilian;british;cajun_creole;filipino;french;greek;irish;italian;jamaican;russian;southern_us;spanish
+paprika,1287,12,brazilian;british;cajun_creole;greek;indian;irish;jamaican;mexican;moroccan;russian;southern_us;spanish
+red pepper,1281,12,cajun_creole;chinese;greek;italian;jamaican;korean;mexican;moroccan;southern_us;spanish;thai;vietnamese
+fish sauce,1247,5,chinese;filipino;korean;thai;vietnamese
+ground cinnamon,1231,11,british;french;greek;indian;irish;jamaican;mexican;moroccan;russian;southern_us;spanish
+avocado,1228,4,brazilian;japanese;mexican;spanish
+canola oil,1223,15,brazilian;british;cajun_creole;chinese;filipino;indian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;thai;vietnamese
+lemon,1218,14,brazilian;british;cajun_creole;filipino;french;greek;indian;irish;italian;japanese;moroccan;russian;southern_us;spanish
+dry white wine,1218,5,cajun_creole;french;greek;italian;spanish
+rice vinegar,1204,5,chinese;japanese;korean;thai;vietnamese
+yellow onion,1203,18,brazilian;british;cajun_creole;chinese;filipino;french;indian;irish;italian;jamaican;korean;mexican;moroccan;russian;southern_us;spanish;thai;vietnamese
+cheddar cheese,1188,5,british;filipino;irish;mexican;southern_us
+tomato paste,1167,12,brazilian;british;cajun_creole;french;greek;indian;irish;italian;mexican;moroccan;russian;spanish
+cilantro leaves,1160,8,brazilian;chinese;indian;japanese;mexican;moroccan;thai;vietnamese
+heavy cream,1146,8,british;cajun_creole;french;indian;irish;italian;russian;southern_us
+fresh basil,1137,5,french;greek;italian;thai;vietnamese
+egg yolks,1114,12,brazilian;british;cajun_creole;filipino;french;greek;irish;italian;japanese;russian;southern_us;spanish
+boneless skinless chicken breasts,1111,10,cajun_creole;chinese;filipino;greek;indian;italian;japanese;mexican;thai;vietnamese
+flat leaves parsley,1094,8,brazilian;cajun_creole;french;greek;italian;moroccan;russian;spanish
+white sugar,1093,15,brazilian;british;chinese;filipino;french;greek;irish;italian;japanese;korean;russian;southern_us;spanish;thai;vietnamese
+potatoes,1086,13,brazilian;british;filipino;french;greek;indian;irish;jamaican;japanese;korean;moroccan;russian;spanish
+lime juice,1072,5,brazilian;jamaican;mexican;thai;vietnamese
+chicken stock,1039,17,brazilian;british;cajun_creole;chinese;filipino;french;irish;italian;jamaican;japanese;korean;mexican;moroccan;southern_us;spanish;thai;vietnamese
+salsa,969,1,mexican
+sesame seeds,966,6,chinese;japanese;korean;moroccan;thai;vietnamese
+corn tortillas,965,1,mexican
+cumin,954,4,brazilian;indian;mexican;moroccan
+ground turmeric,949,6,indian;jamaican;japanese;moroccan;thai;vietnamese
+rice,944,12,brazilian;cajun_creole;chinese;filipino;indian;jamaican;japanese;korean;mexican;spanish;thai;vietnamese
+baking soda,942,7,british;chinese;greek;irish;jamaican;russian;southern_us
+sea salt,940,18,brazilian;british;cajun_creole;filipino;french;greek;indian;irish;italian;jamaican;japanese;korean;mexican;moroccan;russian;southern_us;spanish;thai
+mozzarella cheese,938,1,italian
+egg whites,938,10,brazilian;british;chinese;filipino;french;irish;italian;japanese;russian;southern_us
+cumin seed,935,3,indian;japanese;moroccan
+green chilies,932,5,filipino;indian;japanese;korean;mexican
+garam masala,925,2,indian;japanese
+zucchini,910,7,french;greek;italian;korean;mexican;moroccan;thai
+chicken breasts,904,10,brazilian;cajun_creole;chinese;filipino;greek;indian;jamaican;mexican;thai;vietnamese
+black beans,896,3,brazilian;jamaican;mexican
+flour tortillas,888,1,mexican
+ground beef,877,8,british;filipino;greek;italian;jamaican;korean;mexican;russian
+tomato sauce,876,6,cajun_creole;filipino;greek;italian;mexican;spanish
+dried thyme,873,9,british;cajun_creole;french;greek;irish;italian;jamaican;southern_us;spanish
+buttermilk,863,5,british;cajun_creole;irish;russian;southern_us
+plum tomatoes,858,7,french;greek;indian;italian;mexican;moroccan;spanish
+coconut milk,854,6,brazilian;filipino;indian;jamaican;thai;vietnamese
+granulated sugar,849,12,brazilian;british;cajun_creole;filipino;french;irish;jamaican;japanese;korean;russian;southern_us;vietnamese
+fresh cilantro,841,6,brazilian;indian;mexican;moroccan;thai;vietnamese
+mushrooms,823,10,british;cajun_creole;chinese;french;irish;italian;japanese;korean;russian;thai
+cucumber,792,8,chinese;greek;japanese;korean;russian;spanish;thai;vietnamese
+white pepper,785,7,british;cajun_creole;chinese;french;japanese;thai;vietnamese
+mayonaise,781,9,brazilian;cajun_creole;filipino;french;japanese;mexican;russian;southern_us;vietnamese
+ground coriander,768,4,brazilian;indian;moroccan;thai
+whole milk,764,8,brazilian;british;french;irish;italian;russian;southern_us;spanish
+red wine vinegar,752,5,french;greek;italian;russian;spanish
+tumeric,738,5,indian;jamaican;japanese;moroccan;thai
+fresh mint,722,6,greek;indian;moroccan;spanish;thai;vietnamese
+fresh thyme,714,7,british;cajun_creole;french;irish;italian;jamaican;spanish
+cream cheese,706,8,brazilian;cajun_creole;french;irish;italian;mexican;russian;southern_us
+curry powder,701,6,british;indian;jamaican;moroccan;thai;vietnamese
+cinnamon,696,8,british;greek;indian;irish;jamaican;moroccan;russian;southern_us
+worcestershire sauce,688,6,british;cajun_creole;irish;jamaican;japanese;southern_us
+white onion,684,3,brazilian;jamaican;mexican
+ground ginger,678,7,british;chinese;indian;irish;jamaican;korean;moroccan
+hot sauce,674,4,brazilian;cajun_creole;mexican;southern_us
+parsley,674,10,brazilian;british;cajun_creole;french;greek;irish;italian;moroccan;russian;spanish
+red pepper flakes,669,7,brazilian;chinese;italian;jamaican;korean;thai;vietnamese
+bacon,658,7,brazilian;british;cajun_creole;french;irish;italian;southern_us
+cinnamon sticks,646,6,chinese;greek;indian;moroccan;spanish;vietnamese
+red chili peppers,644,5,chinese;indian;korean;thai;vietnamese
+almonds,636,8,british;french;greek;indian;italian;moroccan;russian;spanish
+whipping cream,619,6,british;french;irish;italian;russian;southern_us
+boneless skinless chicken breast halves,618,6,cajun_creole;chinese;greek;italian;mexican;thai
+peanut oil,610,6,cajun_creole;chinese;korean;southern_us;thai;vietnamese
+cheese,610,2,italian;mexican
+ground nutmeg,605,8,british;french;greek;irish;italian;jamaican;moroccan;southern_us
+cloves,600,3,indian;moroccan;vietnamese
+lemon zest,585,8,british;french;greek;irish;italian;moroccan;russian;spanish
+dried basil,585,3,cajun_creole;greek;italian
+coarse salt,578,5,greek;italian;mexican;moroccan;russian
+warm water,577,6,british;french;italian;moroccan;russian;vietnamese
+balsamic vinegar,574,4,british;greek;italian;spanish
+thyme,570,4,cajun_creole;french;irish;jamaican
+white vinegar,554,8,brazilian;chinese;filipino;jamaican;korean;russian;southern_us;vietnamese
+capers,546,6,cajun_creole;french;greek;italian;russian;spanish
+ground red pepper,538,4,cajun_creole;indian;moroccan;southern_us
+fresh basil leaves,531,3,italian;thai;vietnamese
+onion powder,528,4,cajun_creole;jamaican;mexican;southern_us
+cabbage,526,7,chinese;filipino;irish;japanese;korean;russian;vietnamese
+dijon mustard,513,6,british;cajun_creole;french;irish;russian;southern_us
+cold water,506,8,brazilian;british;chinese;french;jamaican;japanese;korean;russian
+crushed red pepper flakes,505,4,chinese;italian;korean;thai
+mirin,503,2,japanese;korean
+powdered sugar,501,6,british;cajun_creole;french;irish;russian;southern_us
+eggplant,501,4,filipino;greek;italian;moroccan
+orange,496,6,brazilian;chinese;french;irish;moroccan;spanish
+cooking oil,483,4,chinese;filipino;jamaican;thai
+lime wedges,482,4,brazilian;mexican;thai;vietnamese
+light brown sugar,475,6,british;irish;korean;southern_us;thai;vietnamese
+fat free less sodium chicken broth,473,4,french;italian;moroccan;spanish
+ground pork,473,5,chinese;filipino;japanese;russian;vietnamese
+cayenne,470,4,cajun_creole;indian;moroccan;southern_us
+nutmeg,470,6,british;french;greek;irish;jamaican;southern_us
+raisins,460,8,british;filipino;indian;irish;jamaican;moroccan;russian;spanish
+sweet potatoes,460,4,brazilian;jamaican;moroccan;southern_us
+sauce,458,5,cajun_creole;chinese;filipino;japanese;korean
+coriander,458,4,indian;moroccan;thai;vietnamese
+oyster sauce,455,4,chinese;filipino;thai;vietnamese
+beansprouts,454,5,chinese;filipino;korean;thai;vietnamese
+crushed tomatoes,453,3,brazilian;cajun_creole;italian
+black peppercorns,453,6,filipino;french;indian;irish;russian;vietnamese
+pecans,446,1,southern_us
+fresh rosemary,442,3,french;greek;italian
+oregano,440,3,cajun_creole;greek;mexican
+leeks,439,4,british;french;irish;russian
+cherry tomatoes,436,3,greek;italian;thai
+ketchup,432,7,chinese;filipino;jamaican;japanese;korean;russian;southern_us
+hoisin sauce,429,3,chinese;filipino;vietnamese
+white rice,426,6,brazilian;cajun_creole;chinese;filipino;japanese;korean
+low sodium soy sauce,425,5,chinese;filipino;japanese;korean;thai
+bell pepper,419,4,brazilian;cajun_creole;jamaican;mexican
+peanuts,416,3,chinese;thai;vietnamese
+vegetable broth,409,1,moroccan
+spring onions,407,6,chinese;filipino;japanese;korean;thai;vietnamese
+chickpeas,402,4,greek;indian;moroccan;spanish
+coriander seeds,395,4,indian;moroccan;thai;vietnamese
+italian seasoning,395,1,italian
+confectioners sugar,395,6,british;cajun_creole;french;irish;russian;southern_us
+fresh oregano,393,3,greek;italian;spanish
+black olives,390,2,greek;mexican
+lean ground beef,387,3,british;italian;mexican
+low salt chicken broth,385,4,french;italian;moroccan;spanish
+ground pepper,385,3,greek;irish;jamaican
+frozen peas,383,5,british;chinese;indian;irish;spanish
+ham,382,6,cajun_creole;french;irish;russian;southern_us;spanish
+beef broth,381,5,british;filipino;french;irish;russian
+active dry yeast,377,3,cajun_creole;italian;russian
+cajun seasoning,376,2,cajun_creole;southern_us
+green pepper,373,2,cajun_creole;spanish
+ground cloves,371,6,british;indian;irish;jamaican;moroccan;russian
+corn,369,1,mexican
+cornmeal,368,2,jamaican;southern_us
+white wine,367,5,brazilian;cajun_creole;french;italian;spanish
+spinach,367,5,filipino;greek;indian;japanese;korean
+ground allspice,364,5,british;greek;irish;jamaican;moroccan
+plain yogurt,364,2,greek;indian
+lemongrass,364,2,thai;vietnamese
+spaghetti,363,1,italian
+feta cheese crumbles,358,1,greek
+lettuce,358,2,mexican;vietnamese
+hot water,356,2,russian;vietnamese
+toasted sesame oil,355,4,chinese;japanese;korean;vietnamese
+long-grain rice,353,4,brazilian;cajun_creole;jamaican;spanish
+parmigiano reggiano cheese,353,1,italian
+white wine vinegar,352,2,french;spanish
+ricotta cheese,352,1,italian
+fennel seeds,352,1,indian
+boiling water,350,4,british;chinese;irish;moroccan
+pinenuts,348,3,greek;italian;korean
+cider vinegar,348,2,russian;southern_us
+light soy sauce,347,3,chinese;japanese;korean
+smoked paprika,345,4,cajun_creole;mexican;moroccan;spanish
+sake,345,2,japanese;korean
+pork,343,4,chinese;filipino;korean;vietnamese
+boneless chicken skinless thigh,343,4,cajun_creole;chinese;japanese;moroccan
+yellow corn meal,341,1,southern_us
+green beans,341,3,filipino;french;thai
+chile pepper,340,1,mexican
+low sodium chicken broth,339,2,cajun_creole;chinese
+orange juice,338,5,brazilian;british;chinese;jamaican;spanish
+fresh ginger root,338,6,chinese;indian;jamaican;japanese;thai;vietnamese
+half & half,337,2,french;southern_us
+fresh chives,337,4,french;irish;russian;southern_us
+chicken thighs,336,3,filipino;moroccan;spanish
+sweet onion,336,2,southern_us;spanish
+shiitake,331,4,chinese;japanese;korean;thai
+pasta,328,1,italian
+basmati rice,326,1,indian
+monterey jack cheese,325,1,mexican
+tomatillos,322,1,mexican
+chiles,321,3,mexican;thai;vietnamese
+sharp cheddar cheese,321,2,mexican;southern_us
+dark brown sugar,319,5,british;irish;jamaican;korean;southern_us
+vinegar,316,5,chinese;filipino;jamaican;korean;russian
+mustard seeds,313,1,indian
+dark soy sauce,312,2,chinese;japanese
+vanilla,311,5,british;irish;jamaican;russian;southern_us
+dry red wine,309,4,french;greek;italian;spanish
+beef,308,6,filipino;jamaican;japanese;korean;russian;vietnamese
+ghee,307,2,indian;japanese
+hot pepper sauce,306,3,cajun_creole;jamaican;southern_us
+bread crumbs,306,2,british;jamaican
+green chile,305,1,mexican
+tortilla chips,302,1,mexican
+serrano chile,299,3,indian;mexican;vietnamese
+sriracha,298,5,chinese;japanese;korean;thai;vietnamese
+enchilada sauce,295,1,mexican
+coconut,293,4,brazilian;filipino;indian;jamaican
+arborio rice,292,2,italian;spanish
+yellow bell pepper,291,2,greek;spanish
+dry bread crumbs,287,3,greek;jamaican;russian
+fresh parmesan cheese,286,1,italian
+fine sea salt,285,1,french
+fresh coriander,285,3,indian;moroccan;thai
+prosciutto,284,1,italian
+basil,284,2,italian;vietnamese
+red potato,284,3,french;greek;irish
+dry sherry,284,2,chinese;spanish
+garlic paste,282,2,indian;japanese
+radishes,282,4,korean;mexican;russian;vietnamese
+fennel,281,2,french;italian
+corn kernels,280,1,mexican
+juice,280,1,korean
+baguette,279,3,french;spanish;vietnamese
+long grain white rice,277,1,cajun_creole
+saffron threads,277,2,moroccan;spanish
+creole seasoning,276,1,cajun_creole
+sweetened condensed milk,273,3,brazilian;filipino;southern_us
+taco seasoning,271,1,mexican
+mango,270,3,indian;jamaican;thai
+romaine lettuce,270,3,greek;mexican;vietnamese
+apple cider vinegar,268,2,filipino;southern_us
+okra,268,4,cajun_creole;filipino;jamaican;southern_us
+feta cheese,268,1,greek
+basil leaves,267,3,italian;thai;vietnamese
+andouille sausage,267,1,cajun_creole
+unsweetened cocoa powder,266,2,brazilian;french
+russet potatoes,266,4,british;irish;russian;spanish
+pasta sauce,266,1,italian
+walnuts,265,3,british;greek;russian
+shaoxing wine,264,1,chinese
+rice noodles,263,3,filipino;thai;vietnamese
+mint leaves,263,4,indian;moroccan;thai;vietnamese
+peaches,263,1,southern_us
+vegetable oil cooking spray,260,1,irish
+star anise,259,3,chinese;filipino;vietnamese
+flank steak,258,3,chinese;korean;vietnamese
+cream,258,3,british;indian;irish
+refried beans,253,1,mexican
+chinese five-spice powder,253,1,chinese
+linguine,250,1,italian
+yoghurt,247,1,indian
+brown rice,246,1,cajun_creole
+coriander powder,246,2,indian;japanese
+fresh dill,243,2,greek;russian
+golden raisins,240,4,british;irish;moroccan;russian
+roasted red peppers,238,1,spanish
+low-fat milk,237,2,french;irish
+ground cardamom,237,2,indian;moroccan
+lasagna noodles,235,1,italian
+monterey jack,234,1,mexican
+greek yogurt,233,2,greek;indian
+frozen chopped spinach,232,2,greek;italian
+fresh spinach,230,2,greek;korean
+marinara sauce,229,1,italian
+red wine,229,3,british;french;spanish
+shortening,229,2,british;southern_us
+pork tenderloin,228,1,chinese
+grape tomatoes,228,1,greek
+part-skim mozzarella cheese,227,1,italian
+roma tomatoes,227,2,filipino;mexican
+cauliflower,227,1,indian
+napa cabbage,226,4,chinese;filipino;japanese;korean
+lemon wedges,225,1,spanish
+noodles,225,4,chinese;filipino;korean;vietnamese
+bananas,224,5,brazilian;british;filipino;jamaican;southern_us
+thai chile,223,3,filipino;thai;vietnamese
+curry leaves,223,1,indian
+tortillas,222,1,mexican
+coconut oil,221,4,brazilian;indian;jamaican;thai
+rice wine,221,2,chinese;korean
+margarine,220,2,irish;jamaican
+broccoli,220,1,chinese
+firm tofu,220,5,chinese;japanese;korean;thai;vietnamese
+red chili powder,220,2,indian;japanese
+strawberries,219,4,brazilian;british;french;irish
+cashew nuts,218,1,indian
+yukon gold potatoes,218,2,irish;spanish
+tomato purée,217,1,indian
+lemon peel,216,1,british
+bacon slices,212,1,southern_us
+green peas,212,2,indian;spanish
+fresh orange juice,209,2,moroccan;spanish
+green cabbage,208,2,irish;russian
+evaporated milk,208,1,filipino
+saffron,206,3,indian;moroccan;spanish
+chives,206,1,irish
+baking potatoes,206,4,british;irish;russian;spanish
+water chestnuts,205,2,chinese;filipino
+pitted kalamata olives,204,1,greek
+cannellini beans,203,1,italian
+beer,202,2,british;irish
+dark sesame oil,201,2,chinese;korean
+bourbon whiskey,199,1,southern_us
+vegetables,198,2,chinese;russian
+black-eyed peas,196,1,southern_us
+kalamata,196,2,greek;moroccan
+anchovy fillets,193,2,french;italian
+self rising flour,193,2,british;southern_us
+chipotles in adobo,193,1,mexican
+french bread,192,2,cajun_creole;french
+vegetable stock,192,1,moroccan
+unsweetened coconut milk,191,3,brazilian;jamaican;thai
+fresh thyme leaves,190,2,french;jamaican
+broccoli florets,190,1,chinese
+english cucumber,189,3,greek;korean;vietnamese
+couscous,189,1,moroccan
+lettuce leaves,189,2,korean;vietnamese
+sausages,185,2,british;cajun_creole
+guacamole,185,1,mexican
+grits,184,1,southern_us
+tabasco pepper sauce,184,1,cajun_creole
+snow peas,183,2,chinese;thai
+green olives,182,2,moroccan;spanish
+taco seasoning mix,181,1,mexican
+mussels,181,2,french;spanish
+whole wheat flour,179,1,irish
+penne pasta,178,1,italian
+thai basil,178,2,thai;vietnamese
+pancetta,178,1,italian
+jack cheese,178,1,mexican
+arugula,177,1,italian
+stewed tomatoes,175,1,cajun_creole
+frozen corn,175,1,mexican
+butternut squash,174,1,moroccan
+mexican cheese blend,173,1,mexican
+dried rosemary,173,1,greek
+almond extract,173,1,french
+apples,172,2,korean;russian
+pinto beans,171,1,mexican
+spices,171,1,moroccan
+hot red pepper flakes,171,1,korean
+bread crumb fresh,170,1,russian
+brandy,169,3,british;french;spanish
+pure vanilla extract,169,1,southern_us
+collard greens,167,2,brazilian;southern_us
+vanilla beans,167,1,french
+ice water,164,1,french
+provolone cheese,164,1,italian
+semisweet chocolate,164,1,french
+mint,163,2,greek;vietnamese
+ice,160,1,brazilian
+sherry vinegar,160,1,spanish
+salmon fillets,159,2,japanese;russian
+fettucine,159,1,italian
+beef stock,159,2,british;irish
+light corn syrup,159,1,southern_us
+cream of tartar,159,2,british;french
+chili flakes,158,1,korean
+wonton wrappers,158,1,chinese
+asian fish sauce,158,2,thai;vietnamese
+lard,157,1,british
+pecorino romano cheese,157,1,italian
+reduced sodium soy sauce,157,3,chinese;japanese;korean
+light coconut milk,156,2,brazilian;thai
+roasted peanuts,156,2,thai;vietnamese
+poblano chiles,155,1,mexican
+plain flour,154,2,british;jamaican
+cardamom pods,154,1,indian
+meat,152,1,jamaican
+chicken breast halves,152,1,moroccan
+dry mustard,152,2,british;southern_us
+jasmine rice,152,1,thai
+daikon,150,3,japanese;korean;vietnamese
+chipotle chile,150,1,mexican
+garbanzo beans,148,2,greek;moroccan
+polenta,148,1,italian
+chili sauce,147,2,chinese;thai
+crème fraîche,145,2,french;russian
+peppercorns,144,1,filipino
+panko breadcrumbs,144,1,japanese
+cotija,143,1,mexican
+ancho chile pepper,143,1,mexican
+szechwan peppercorns,142,1,chinese
+gochujang base,142,1,korean
+fresh tarragon,142,1,french
+pimentos,141,1,spanish
+queso fresco,141,1,mexican
+parsley sprigs,140,1,french
+bittersweet chocolate,140,1,french
+smoked sausage,139,1,cajun_creole
+ground cayenne pepper,139,1,moroccan
+vegetable shortening,138,1,southern_us
+bamboo shoots,137,1,chinese
+italian sausage,137,1,italian
+lime zest,137,1,thai
+extra firm tofu,137,1,thai
+ground lamb,136,2,greek;moroccan
+tofu,136,2,japanese;korean
+salsa verde,135,1,mexican
+pork shoulder,135,1,filipino
+sweet paprika,134,1,moroccan
+fat free milk,134,1,irish
+red cabbage,134,1,russian
+chicken wings,133,2,chinese;korean
+dried apricot,133,1,moroccan
+kaffir lime leaves,133,1,thai
+tequila,133,1,mexican
+chinese rice wine,131,1,chinese
+seeds,130,1,indian
+garlic chili sauce,130,2,chinese;vietnamese
+rice flour,130,2,korean;vietnamese
+caster sugar,130,2,british;japanese
+ice cubes,130,1,brazilian
+allspice,129,1,jamaican
+dashi,128,1,japanese
+thai red curry paste,127,1,thai
+barbecue sauce,126,1,southern_us
+dried shiitake mushrooms,124,3,chinese;japanese;korean
+pork belly,124,2,filipino;korean
+chili paste,122,2,korean;vietnamese
+peanut butter,122,1,thai
+red curry paste,122,1,thai
+palm sugar,122,1,thai
+chile powder,120,1,korean
+egg,120,2,filipino;russian
+ginger paste,119,1,indian
+poblano peppers,119,1,mexican
+bok choy,119,2,chinese;filipino
+granny smith apples,119,1,russian
+crawfish,118,1,cajun_creole
+chicken legs,117,1,filipino
+greek style plain yogurt,117,1,greek
+lump crab meat,117,1,cajun_creole
+dark rum,116,1,jamaican
+nori,115,2,japanese;korean
+egg noodles,115,1,chinese
+pork sausages,115,2,british;irish
+turnips,113,2,irish;moroccan
+sweet chili sauce,112,1,thai
+black mustard seeds,112,1,indian
+kimchi,112,1,korean
+creamy peanut butter,111,1,thai
+paneer,110,1,indian
+red lentils,110,1,indian
+yeast,109,1,russian
+catfish fillets,109,1,cajun_creole
+chili oil,109,1,chinese
+thai fish sauce,108,1,thai
+clams,108,1,spanish
+green tomatoes,108,1,southern_us
+beets,107,1,russian
+cardamom,106,1,indian
+molasses,106,1,jamaican
+frozen pastry puff sheets,106,2,british;french
+curry paste,106,1,thai
+marjoram,103,1,russian
+cornflour,103,1,chinese
+chorizo sausage,103,1,spanish
+pecan halves,102,1,southern_us
+swiss cheese,101,1,french
+pears,100,1,korean
+leaves,100,2,filipino;vietnamese
+cottage cheese,100,1,russian
+lemon grass,100,2,thai;vietnamese
+gruyere cheese,99,1,french
+old bay seasoning,98,1,cajun_creole
+fresh shiitake mushrooms,96,1,japanese
+dill,96,2,greek;russian
+red kidney beans,95,2,cajun_creole;jamaican
+dried currants,95,2,british;irish
+cognac,94,1,french
+blanched almonds,93,1,spanish
+rice vermicelli,93,1,vietnamese
+leg of lamb,92,2,greek;moroccan
+fresh raspberries,92,1,british
+orzo,91,1,greek
+tamari soy sauce,90,1,japanese
+oysters,87,1,cajun_creole
+herbs,87,1,vietnamese
+amchur,87,1,indian
+lamb shoulder,87,2,irish;moroccan
+white cornmeal,86,1,southern_us
+baby bok choy,86,1,chinese
+green cardamom,86,1,indian
+quickcooking grits,86,1,southern_us
+galangal,85,1,thai
+squid,85,1,filipino
+pearl onions,85,1,french
+mung bean sprouts,85,1,vietnamese
+rum,84,1,jamaican
+tamarind paste,84,1,thai
+lamb,84,1,moroccan
+tomato juice,83,1,spanish
+low-fat buttermilk,82,1,irish
+caraway seeds,82,2,irish;russian
+pineapple juice,82,1,jamaican
+sushi rice,81,1,japanese
+green cardamom pods,80,1,indian
+sherry,79,1,chinese
+red beans,78,1,cajun_creole
+coconut cream,77,2,brazilian;filipino
+fish fillets,77,1,brazilian
+white sesame seeds,76,1,japanese
+condensed milk,74,2,brazilian;filipino
+dried shrimp,74,1,brazilian
+miso paste,73,1,japanese
+superfine sugar,73,1,brazilian
+fenugreek seeds,73,1,indian
+asafoetida,73,1,indian
+beef ribs short,71,1,korean
+white miso,71,1,japanese
+fat free yogurt,70,1,greek
+chorizo,70,1,spanish
+poppy seeds,70,1,russian
+cachaca,70,1,brazilian
+tomato ketchup,69,1,jamaican
+rice paper,69,1,vietnamese
+masala,69,1,indian
+fresh curry leaves,69,1,indian
+urad dal,68,1,indian
+soba noodles,68,1,japanese
+hot pepper,68,1,jamaican
+parsnips,68,2,irish;russian
+phyllo dough,67,1,greek
+konbu,66,1,japanese
+creole mustard,65,1,cajun_creole
+beef tenderloin,65,1,british
+preserved lemon,63,1,moroccan
+corn syrup,63,1,korean
+short-grain rice,62,2,japanese;korean
+tahini,62,1,greek
+gruyère cheese,61,1,french
+beef brisket,61,1,irish
+prunes,61,1,moroccan
+ramen noodles,60,1,japanese
+cocoa powder,60,1,brazilian
+manchego cheese,60,1,spanish
+bird chile,60,1,vietnamese
+fish stock,59,1,brazilian
+spring roll wrappers,58,1,filipino
+dates,58,2,british;moroccan
+lower sodium soy sauce,57,1,korean
+pepper flakes,57,1,korean
+seaweed,57,2,japanese;korean
+shrimp paste,56,1,filipino
+smoked salmon,55,1,russian
+anchovies,53,1,korean
+puff pastry,51,1,british
+dried cranberries,51,1,irish
+malt vinegar,51,2,british;jamaican
+spanish chorizo,51,1,spanish
+thai green curry paste,50,1,thai
+gari,50,1,japanese
+file powder,49,1,cajun_creole
+pitted date,49,2,british;moroccan
+tapioca flour,49,1,brazilian
+udon,48,1,japanese
+pitas,47,1,greek
+rice sticks noodles,47,1,vietnamese
+miso,47,1,japanese
+enokitake,47,2,japanese;korean
+currant,47,2,british;irish
+eye steaks,47,1,korean
+scotch bonnet chile,46,1,jamaican
+green curry paste,46,1,thai
+black sesame seeds,46,1,japanese
+lime leaves,46,1,thai
+ras el hanout,44,1,moroccan
+asian pear,44,1,korean
+greek seasoning,43,1,greek
+dried rice noodles,42,1,vietnamese
+dried bonito flakes,42,1,japanese
+dill pickles,42,1,russian
+harissa,42,1,moroccan
+simple syrup,42,1,brazilian
+yams,41,1,jamaican
+pita bread,40,1,greek
+double cream,40,1,british
+wasabi paste,39,1,japanese
+bonito flakes,38,1,japanese
+vietnamese fish sauce,38,1,vietnamese
+tapioca starch,38,1,brazilian
+berries,37,1,jamaican
+orange flower water,37,1,moroccan
+dried black beans,36,1,brazilian
+pickles,36,1,russian
+ground thyme,36,1,jamaican
+spanish paprika,33,1,spanish
+mixed spice,33,1,british
+rice cakes,33,1,korean
+corned beef,32,1,irish
+wasabi,32,1,japanese
+irish whiskey,31,1,irish
+habanero pepper,31,1,jamaican
+sweet rice flour,30,1,korean
+gochugaru,30,1,korean
+glutinous rice,30,1,filipino
+golden syrup,30,1,british
+red miso,29,1,japanese
+japanese soy sauce,29,1,japanese
+sauerkraut,28,1,russian
+serrano ham,28,1,spanish
+short ribs,28,1,korean
+roasted sesame seeds,27,1,korean
+stout,26,1,irish
+guinness beer,26,1,irish
+kiwi,26,1,korean
+hot dogs,23,1,filipino
+dill weed,23,1,russian
+korean chile flakes,22,1,korean
+jamaican jerk season,22,1,jamaican
+irish cream liqueur,22,1,irish
+almond milk,22,1,brazilian
+vietnamese coriander,21,1,vietnamese
+harissa paste,21,1,moroccan
+whole peppercorn,21,1,filipino
+buckwheat flour,21,1,russian
+raspberry jam,20,1,british
+soybean sprouts,20,1,korean
+liver,20,1,filipino
+hearts of palm,19,1,brazilian
+stilton cheese,18,1,british
+chocolate sprinkles,18,1,brazilian
+suet,18,1,british
+calamansi juice,17,1,filipino
+lumpia wrappers,16,1,filipino
+jackfruit,16,1,filipino
+farmer cheese,15,1,russian
+calamansi,15,1,filipino
+soybean paste,14,1,korean
+açai,14,1,brazilian
+caviar,13,1,russian
+palm oil,12,1,brazilian
+manioc flour,12,1,brazilian
+granola,11,1,brazilian
+baileys irish cream liqueur,11,1,irish
+lumpia skins,10,1,filipino
+frozen banana,9,1,brazilian

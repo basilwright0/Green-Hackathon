@@ -1,0 +1,55 @@
+{
+  "Beef (beef herd)": {
+    "fdc_desc": "Beef, grass-fed, ground, raw",
+    "fiber_g": 0.0,
+    "protein_g": 19.4,
+    "kcal": 198
+  },
+  "Beef (dairy herd)": {
+    "fdc_desc": "Beef, grass-fed, ground, raw",
+    "fiber_g": 0.0,
+    "protein_g": 19.4,
+    "kcal": 198
+  },
+  "Lamb & Mutton": {
+    "fdc_desc": "Lamb, ground, raw",
+    "kcal": 282,
+    "protein_g": 16.6,
+    "fiber_g": 0.0
+  },
+  "Poultry Meat": {
+    "fdc_desc": "Chicken, broilers or fryers, meat only, raw",
+    "kcal": 119,
+    "protein_g": 21.4,
+    "fiber_g": 0.0
+  },
+  "Fish (farmed)": {
+    "fdc_desc": "Fish, salmon, Atlantic, farmed, raw",
+    "kcal": 208,
+    "protein_g": 20.4,
+    "fiber_g": 0.0
+  },
+  "Prawns (farmed)": {
+    "fdc_desc": "Crustaceans, shrimp, raw",
+    "kcal": 85.0,
+    "protein_g": 20.1
+  },
+  "Eggs": {
+    "fdc_desc": "Egg, whole, raw, fresh",
+    "kcal": 143,
+    "protein_g": 12.6,
+    "fiber_g": 0.0
+  },
+  "Tofu": {
+    "fdc_desc": "Tofu, raw, firm, prepared with calcium sulfate",
+    "fiber_g": 2.3,
+    "kcal": 144,
+    "protein_g": 17.3
+  },
+  "Other Pulses": {
+    "fdc_desc": "Lentils, mature seeds, cooked, boiled, with salt",
+    "fiber_g": 7.9,
+    "kcal": 114,
+    "protein_g": 9.0
+  }
+}

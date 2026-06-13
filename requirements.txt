@@ -1,0 +1,33 @@
+# Build-time Python dependencies for assembling the custom dataset.
+# These run OFFLINE on a laptop to produce the browser-ready JSON.
+# They are NOT shipped to the browser (the app is client-side only).
+#
+# Setup:
+#   python -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt   # Windows
+#   source .venv/bin/activate && pip install -r requirements.txt   # macOS/Linux
+#
+# Verified on Python 3.13.12, 2026-06-13.
+
+# --- data wrangling ---
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+
+# --- FlavorGraph nearest-neighbor / cosine similarity (precompute substitutes) ---
+scikit-learn==1.9.0
+
+# --- entity resolution: fuzzy-match source ingredient names -> canonical_id ---
+rapidfuzz==3.14.5
+
+# --- ingredient name parsing: free-text -> (name, qty, unit). Build-time only. ---
+ingredient-parser-nlp==2.7.0
+nltk==3.9.4   # pulled in by the parser; downloads averaged_perceptron_tagger_eng on first run
+
+# --- downloading source datasets ---
+requests==2.34.2
+openpyxl==3.1.5   # read .xlsx sources (SU-EATABLE LIFE, Agribalyse)
+kaggle==2.2.1     # download Kaggle-hosted sets (What's Cooking, Food.com) -- needs a Kaggle API token
+
+# --- niceties ---
+tqdm==4.68.2

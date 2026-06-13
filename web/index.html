@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verdant — greener recipe swaps</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="logo">🌱 Verdant</h1>
+      <p class="tagline">See the greener version of any recipe — and what you save by cooking it.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- INPUT -->
+    <section class="card input-card" aria-label="Submit a recipe">
+      <div class="tabs" role="tablist">
+        <button id="tab-paste" class="tab active" role="tab" aria-selected="true">📋 Paste recipe</button>
+        <button id="tab-link" class="tab" role="tab" aria-selected="false">🔗 Import from link</button>
+      </div>
+
+      <div id="panel-paste" class="panel">
+        <label for="recipe-text" class="sr-only">Paste your recipe ingredients</label>
+        <textarea id="recipe-text" rows="9"
+          placeholder="Paste your ingredients, one per line, e.g.&#10;500g beef mince&#10;1 onion, chopped&#10;2 cloves garlic&#10;400g canned tomatoes&#10;200g spaghetti"></textarea>
+      </div>
+
+      <div id="panel-link" class="panel hidden">
+        <label for="recipe-url" class="sr-only">Recipe URL</label>
+        <input id="recipe-url" type="url" placeholder="https://www.allrecipes.com/recipe/..." />
+        <p class="hint">Demo link import supports <strong>AllRecipes.com</strong>. (Client-side fetch depends on the network — if it fails, just paste.)</p>
+      </div>
+
+      <div class="controls">
+        <div class="cuisine-pick">
+          <label for="cuisine">Cuisine</label>
+          <select id="cuisine">
+            <option value="">Any</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button id="btn-example" class="btn ghost">Try an example</button>
+          <button id="btn-analyze" class="btn primary">Analyze recipe →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results" class="results hidden" aria-live="polite">
+      <div id="summary" class="card summary"></div>
+      <div class="sort-bar">
+        <span class="sort-label">Order alternatives by</span>
+        <div class="seg" role="group" aria-label="Sort alternatives">
+          <button id="sort-green" class="segbtn active">🌍 Greenest</button>
+          <button id="sort-fit" class="segbtn">😋 Best flavour match</button>
+        </div>
+      </div>
+      <div id="ingredient-list" class="ingredient-list"></div>
+      <p class="data-note" id="data-note"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Impact data: Poore &amp; Nemecek (2018) via Our World in Data · categories: FlavorGraph · cuisines: What's Cooking.
+    Values are global averages — treat as guidance, not precision. Cost &amp; nutrition are illustrative.</p>
+  </footer>
+
+  <script src="dataset.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

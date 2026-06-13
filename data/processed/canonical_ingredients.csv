@@ -1,0 +1,840 @@
+canonical_id,category,role,impact_class,ghg,land,water,eutroph,low_impact,n_substitutes,global_freq,cuisines
+salt,Sauce/Powder/Dressing,,,,,,,False,0,23039,indian;jamaican;russian;moroccan;irish;southern_us
+garlic,Plant/Vegetable,,,,,,,False,0,16400,korean;filipino;vietnamese;thai;chinese;spanish
+onion,Plant/Vegetable,vegetable,Onions & Leeks,0.5,0.39,14.3,3.24,True,0,14107,cajun_creole;indian;moroccan;mexican;filipino;jamaican
+pepper,Spice,,,,,,,False,0,13295,jamaican;greek;filipino;moroccan;italian;cajun_creole
+olive oil,Essential Oil/Fat,,,,,,,False,0,10601,moroccan;spanish;greek;italian;french;brazilian
+water,Beverage,,,,,,,False,0,8959,filipino;jamaican;chinese;vietnamese;russian;korean
+butter,Dairy,,,,,,,False,0,7893,british;irish;southern_us;french;russian;cajun_creole
+egg,Meat/Animal Product,protein,Eggs,4.67,6.27,577.7,21.76,False,2,6539,russian;british;southern_us;irish;french;spanish
+sugar,Sauce/Powder/Dressing,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,6468,vietnamese;korean;russian;chinese;japanese;southern_us
+flour,Cereal/Crop/Bean,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,6149,british;irish;russian;southern_us;cajun_creole;french
+green onion,Plant/Vegetable,vegetable,Onions & Leeks,0.5,0.39,14.3,3.24,True,0,5811,korean;chinese;jamaican;vietnamese;japanese;thai
+tomato,Plant/Vegetable,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,5800,indian;mexican;spanish;cajun_creole;moroccan;greek
+cilantro,Plant/Vegetable,,,,,,,False,0,5618,thai;mexican;vietnamese;indian;moroccan;brazilian
+chicken,Meat/Animal Product,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,5357,thai;chinese;mexican;jamaican;moroccan;cajun_creole
+ginger,Plant/Vegetable,,,,,,,False,0,4648,chinese;indian;korean;moroccan;thai;japanese
+vegetable oil,Essential Oil/Fat,,,,,,,False,0,4385,chinese;thai;indian;jamaican;vietnamese;japanese
+cumin,Spice,,,,,,,False,0,3675,moroccan;mexican;indian;spanish;brazilian;jamaican
+soy sauce,Sauce/Powder/Dressing,,,,,,,False,0,3626,chinese;korean;japanese;filipino;thai;vietnamese
+milk,Dairy,dairy,Milk,3.15,8.95,628.2,10.65,False,1,3589,british;irish;southern_us;russian;french;brazilian
+bell pepper,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,3524,cajun_creole;spanish;thai;brazilian;mexican;jamaican
+carrot,Plant/Vegetable,vegetable,Root Vegetables,0.43,0.33,28.4,1.61,True,0,3110,vietnamese;korean;moroccan;filipino;irish;russian
+lemon juice,Beverage,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,3066,greek;moroccan;indian;french;russian;italian
+parmesan cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,2785,italian;brazilian
+oregano,Spice,,,,,,,False,0,2518,greek;cajun_creole;mexican;italian;spanish
+parsley,Plant/Vegetable,,,,,,,False,0,2509,cajun_creole;moroccan;greek;spanish;italian;french
+lime juice,Beverage,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,2427,thai;vietnamese;mexican;jamaican;brazilian;indian
+thyme,Plant/Vegetable,,,,,,,False,0,2142,jamaican;cajun_creole;french;irish;spanish;british
+shrimp,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,2139,cajun_creole;thai;vietnamese;spanish;brazilian;chinese
+brown sugar,Sauce/Powder/Dressing,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,2064,thai;korean;jamaican;filipino;southern_us;chinese
+chili powder,Sauce/Powder/Dressing,,,,,,,False,0,2057,mexican;indian;cajun_creole
+oil,Essential Oil/Fat,,,,,,,False,0,1971,filipino;indian;chinese;japanese;vietnamese;jamaican
+basil,Plant/Vegetable,,,,,,,False,0,1957,italian;thai;vietnamese;greek;cajun_creole
+celery,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,1922,cajun_creole;russian;southern_us;irish;italian;french
+cinnamon,Spice,,,,,,,False,0,1911,moroccan;jamaican;indian;southern_us;greek;british
+beef,Meat/Animal Product,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,1889,korean;mexican;filipino;jamaican;vietnamese;russian
+bay leave,,,,,,,,False,0,1887,cajun_creole;filipino;brazilian;french;spanish;irish
+red pepper,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,1812,cajun_creole;thai;moroccan;korean;italian;spanish
+sesame oil,Essential Oil/Fat,,,,,,,False,0,1773,korean;chinese;japanese;vietnamese;thai
+corn starch,,grain,Maize,1.7,2.94,215.7,4.03,True,1,1757,chinese;filipino;japanese;vietnamese;thai
+baking powder,Sauce/Powder/Dressing,,,,,,,False,0,1738,southern_us;irish;british;jamaican;russian
+jalapeno chily,,,,,,,,False,0,1730,mexican;vietnamese;jamaican;thai;indian;brazilian
+cayenne pepper,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,1660,cajun_creole;moroccan;indian;jamaican;southern_us;mexican
+chicken broth,Meat/Animal Product,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,1594,cajun_creole;chinese;mexican;thai;southern_us;filipino
+sour cream,Dairy,,,,,,,False,0,1593,russian;mexican
+shallot,Plant/Vegetable,vegetable,Onions & Leeks,0.5,0.39,14.3,3.24,True,0,1496,vietnamese;thai;french;italian
+cooking spray,ETC,,,,,,,False,0,1490,irish;french;italian;greek;moroccan;spanish
+pork,Meat/Animal Product,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,1483,filipino;chinese;vietnamese;korean;japanese;thai
+lime,Fruit,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,1467,brazilian;thai;vietnamese;mexican;jamaican
+vanilla extract,Plant/Vegetable,,,,,,,False,0,1465,southern_us;french;british;russian;irish;jamaican
+coriander,Plant/Vegetable,,,,,,,False,0,1454,moroccan;indian;thai;vietnamese;brazilian
+garlic powder,Sauce/Powder/Dressing,,,,,,,False,0,1442,cajun_creole;mexican;jamaican;southern_us
+red pepper flake,Spice,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,1342,korean;chinese;thai;italian;brazilian
+honey,Sauce/Powder/Dressing,,,,,,,False,0,1316,moroccan;korean;chinese;greek;japanese;thai
+paprika,Plant/Vegetable,,,,,,,False,0,1307,moroccan;cajun_creole;spanish;indian;southern_us;jamaican
+cheddar cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,1254,mexican;british
+fish sauce,Sauce/Powder/Dressing,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,1247,vietnamese;thai;filipino;korean
+lemon,Fruit,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,1244,moroccan;greek;spanish;russian;filipino;british
+avocado,Fruit,,,,,,,False,0,1228,mexican;japanese
+canola oil,Essential Oil/Fat,,,,,,,False,0,1223,vietnamese;chinese;korean;indian;cajun_creole;thai
+dry white wine,Beverage Alcoholic,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,1218,spanish;french;italian
+rice vinegar,Sauce/Powder/Dressing,grain,Rice,4.45,2.8,2248.4,35.07,False,4,1204,japanese;chinese;vietnamese;korean;thai
+potato,Plant/Vegetable,starch,Potatoes,0.46,0.88,59.1,3.48,True,0,1185,irish;russian;british;indian;spanish;filipino
+tomato paste,Sauce/Powder/Dressing,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,1167,moroccan;cajun_creole;indian;italian
+heavy cream,Sauce/Powder/Dressing,,,,,,,False,0,1146,british;french;irish;southern_us
+sauce,,,,,,,,False,0,1123,cajun_creole;southern_us;mexican
+egg yolk,Meat/Animal Product,protein,Eggs,4.67,6.27,577.7,21.76,False,2,1114,french;british;russian;brazilian;spanish
+mushroom,Fungus,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,1108,italian;russian;korean;chinese;thai;french
+flat leaves parsley,,,,,,,,False,0,1094,spanish;moroccan;italian;greek;french
+white sugar,Spice,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,1093,filipino;british;irish;southern_us;japanese
+nutmeg,Nut/Seed,,,,,,,False,0,1086,jamaican;british;irish;french;southern_us;greek
+coconut milk,Dairy,,,,,,,False,0,1057,thai;jamaican;brazilian;filipino;indian;vietnamese
+chicken stock,Sauce/Powder/Dressing,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,1056,moroccan;chinese;cajun_creole;thai
+clove,Spice,,,,,,,False,0,1047,indian;jamaican;moroccan;vietnamese
+black bean,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,1012,mexican;brazilian
+rice,Cereal/Crop/Bean,grain,Rice,4.45,2.8,2248.4,35.07,False,4,982,cajun_creole;korean;indian;chinese;thai
+salsa,Sauce/Powder/Dressing,,,,,,,False,0,973,mexican
+corn tortilla,Cereal/Crop/Bean,grain,Maize,1.7,2.94,215.7,4.03,True,1,972,mexican
+sesame seed,Nut/Seed,,,,,,,False,0,966,korean;japanese;chinese
+turmeric,Plant/Vegetable,,,,,,,False,0,958,indian;moroccan
+baking soda,Sauce/Powder/Dressing,,,,,,,False,0,942,irish;southern_us;british;russian
+mozzarella cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,939,italian
+egg white,Meat/Animal Product,protein,Eggs,4.67,6.27,577.7,21.76,False,2,938,french
+cumin seed,Nut/Seed,,,,,,,False,0,935,indian;moroccan
+green chily,,,,,,,,False,0,932,indian;mexican
+garam masala,,,,,,,,False,0,926,indian
+zucchini,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,910,korean;moroccan;italian;greek
+flour tortilla,Cereal/Crop/Bean,grain,Maize,1.7,2.94,215.7,4.03,True,1,888,mexican
+buttermilk,Dairy,,,,,,,False,0,878,southern_us;irish
+mint,Bakery/Dessert/Snack,,,,,,,False,0,876,vietnamese;greek;moroccan;thai
+tomato sauce,Sauce/Powder/Dressing,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,876,italian;filipino
+spinach,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,873,greek;korean;italian
+plum tomato,Fruit,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,858,spanish;italian;greek
+granulated sugar,Sauce/Powder/Dressing,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,856,southern_us;irish;brazilian;french
+cucumber,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,844,greek;vietnamese;spanish;korean;thai;japanese
+basil leave,,,,,,,,False,0,825,italian;thai;vietnamese
+rosemary,Flower,,,,,,,False,0,791,italian;greek
+white pepper,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,785,chinese;vietnamese;cajun_creole
+mayonaise,,,,,,,,False,0,781,russian;cajun_creole;southern_us;vietnamese
+cream cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,769,russian
+tumeric,,,,,,,,False,0,763,indian;moroccan
+red wine vinegar,Beverage Alcoholic,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,752,greek;spanish;russian
+almond,Nut/Seed,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,713,moroccan;spanish
+curry powder,Sauce/Powder/Dressing,,,,,,,False,0,709,indian;jamaican;thai
+bacon,Meat/Animal Product,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,689,irish;southern_us;brazilian
+worcestershire sauce,Sauce/Powder/Dressing,,,,,,,False,0,688,cajun_creole;british;southern_us
+cinnamon stick,Plant/Vegetable,,,,,,,False,0,646,moroccan;indian;vietnamese
+red chili pepper,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,644,thai;vietnamese;indian;chinese;korean
+sodium chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,635,
+cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,620,mexican
+whipping cream,Dairy,,,,,,,False,0,620,british;french
+peanut oil,Essential Oil/Fat,,,,,,,False,0,610,chinese;thai
+pea,Plant/Vegetable,protein,Peas,0.98,7.46,396.6,7.52,True,0,607,indian;spanish
+corn,Cereal/Crop/Bean,grain,Maize,1.7,2.94,215.7,4.03,True,1,597,mexican
+lemon zest,Fruit,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,585,greek
+sodium soy sauce,,,,,,,,False,0,582,chinese;korean;japanese;thai
+balsamic vinegar,Sauce/Powder/Dressing,,,,,,,False,0,574,italian
+chickpea,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,571,moroccan;indian;greek
+white vinegar,Sauce/Powder/Dressing,,,,,,,False,0,554,filipino;jamaican
+chive,Plant/Vegetable,,,,,,,False,0,547,french
+orange juice,Beverage,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,547,jamaican
+tofu,Dish/End Product,protein,Tofu,3.16,3.52,148.6,6.16,False,0,547,japanese;korean;thai;vietnamese;chinese
+caper,Cereal/Crop/Bean,,,,,,,False,0,546,
+pecan,Nut/Seed,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,531,southern_us
+yogurt,Dairy,dairy,Milk,3.15,8.95,628.2,10.65,False,1,529,indian;greek
+onion powder,Sauce/Powder/Dressing,vegetable,Onions & Leeks,0.5,0.39,14.3,3.24,True,0,528,cajun_creole;jamaican
+cabbage,Plant/Vegetable,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,526,russian;irish;filipino
+allspice,Spice,,,,,,,False,0,519,jamaican;moroccan
+dijon mustard,Sauce/Powder/Dressing,,,,,,,False,0,513,french
+mirin,,,,,,,,False,0,503,japanese;korean
+eggplant,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,501,greek;moroccan
+powdered sugar,Sauce/Powder/Dressing,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,501,russian;french
+orange,Fruit,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,499,spanish
+cooking oil,Essential Oil/Fat,,,,,,,False,0,483,filipino;jamaican;chinese
+lime wedge,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,482,thai;vietnamese
+bread crumb,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,476,
+less sodium chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,476,
+cayenne,Plant/Vegetable,,,,,,,False,0,470,moroccan;cajun_creole
+raisin,Fruit,,,,,,,False,0,460,irish;moroccan;russian;british
+sweet potato,Plant/Vegetable,starch,Potatoes,0.46,0.88,59.1,3.48,True,0,460,moroccan;southern_us
+ginger root,,,,,,,,False,0,459,chinese;indian
+vegetable broth,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,458,moroccan
+peanut,Nut/Seed,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,457,thai;vietnamese
+oyster sauce,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,455,chinese;filipino
+beansprout,,,,,,,,False,0,454,vietnamese;thai;chinese
+black peppercorn,,,,,,,,False,0,453,filipino;indian
+sharp cheddar cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,444,southern_us
+corn kernel,,grain,Maize,1.7,2.94,215.7,4.03,True,1,440,mexican
+green bean,Cereal/Crop/Bean,,,,,,,False,0,439,thai
+leek,Plant/Vegetable,vegetable,Onions & Leeks,0.5,0.39,14.3,3.24,True,0,439,irish;french
+black olive,Essential Oil/Fat,,,,,,,False,0,437,greek
+cherry tomato,Plant/Vegetable,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,436,greek
+white rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,436,cajun_creole
+ketchup,Sauce/Powder/Dressing,,,,,,,False,0,432,chinese
+hoisin sauce,,,,,,,,False,0,429,chinese;vietnamese
+beef broth,Meat/Animal Product,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,413,
+confectioners sugar,,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,395,
+coriander seed,,,,,,,,False,0,395,indian;moroccan
+italian seasoning,Sauce/Powder/Dressing,,,,,,,False,0,395,italian
+ricotta cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,389,italian
+ham,Meat/Animal Product,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,386,cajun_creole
+salt chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,385,
+active dry yeast,Fungus,,,,,,,False,0,377,russian
+cajun seasoning,,,,,,,,False,0,376,cajun_creole
+chile,,,,,,,,False,0,376,
+green pepper,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,373,cajun_creole
+cornmeal,Cereal/Crop/Bean,grain,Maize,1.7,2.94,215.7,4.03,True,1,368,southern_us
+white wine,Beverage Alcoholic,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,367,
+lemongrass,,,,,,,,False,0,364,thai;vietnamese
+spaghetti,Cereal/Crop/Bean,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,363,
+feta cheese crumble,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,358,greek
+lettuce,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,358,
+smoked paprika,,,,,,,,False,0,357,spanish
+monterey jack cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,355,mexican
+toasted sesame oil,,,,,,,,False,0,355,korean;chinese;japanese
+long-grain rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,353,cajun_creole
+parmigiano reggiano cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,353,
+fennel seed,,,,,,,,False,0,352,indian
+white wine vinegar,Sauce/Powder/Dressing,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,352,
+dill,Plant/Vegetable,,,,,,,False,0,350,russian;greek
+pasta,Cereal/Crop/Bean,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,349,
+cider vinegar,Sauce/Powder/Dressing,,,,,,,False,0,348,
+pinenut,,,,,,,,False,0,348,
+sage,Plant/Vegetable,,,,,,,False,0,346,
+chile pepper,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,345,
+sake,Beverage Alcoholic,,,,,,,False,0,345,japanese
+cardamom,Spice,,,,,,,False,0,341,indian
+yellow corn meal,,grain,Maize,1.7,2.94,215.7,4.03,True,1,341,southern_us
+pepper sauce,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,339,jamaican;cajun_creole
+half & half,,,,,,,,False,0,337,
+shiitake,,,,,,,,False,0,331,korean;japanese
+basmati rice,Cereal/Crop/Bean,grain,Rice,4.45,2.8,2248.4,35.07,False,4,326,indian
+tomatillo,,,,,,,,False,0,322,mexican
+dark brown sugar,Sauce/Powder/Dressing,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,319,
+vinegar,Sauce/Powder/Dressing,,,,,,,False,0,316,filipino
+cream,Dairy,,,,,,,False,0,315,
+mustard seed,,,,,,,,False,0,313,indian
+vanilla,Plant/Vegetable,,,,,,,False,0,313,
+dark soy sauce,,,,,,,,False,0,312,chinese
+coconut,Fruit,,,,,,,False,0,311,indian;brazilian
+green chile,,,,,,,,False,0,311,
+dry red wine,,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,309,
+turkey,Meat/Animal Product,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,309,
+ghee,Essential Oil/Fat,,,,,,,False,0,307,indian
+rice noodle,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,305,vietnamese;thai
+tortilla chip,Cereal/Crop/Bean,grain,Maize,1.7,2.94,215.7,4.03,True,1,304,mexican
+dry bread crumb,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,303,
+fennel,Plant/Vegetable,,,,,,,False,0,300,
+serrano chile,,,,,,,,False,0,299,
+sriracha,,,,,,,,False,0,298,vietnamese;thai
+walnut,Nut/Seed,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,297,russian
+enchilada sauce,,,,,,,,False,0,295,mexican
+arborio rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,292,
+greek yogurt,Dairy,dairy,Milk,3.15,8.95,628.2,10.65,False,1,292,greek
+okra,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,292,cajun_creole
+curry leave,,,,,,,,False,0,291,indian
+olive,Plant/Vegetable,,,,,,,False,0,288,
+prosciutto,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,285,
+dry sherry,,,,,,,,False,0,284,chinese
+red potato,Plant/Vegetable,starch,Potatoes,0.46,0.88,59.1,3.48,True,0,284,irish
+garlic paste,,,,,,,,False,0,282,indian
+radishe,,,,,,,,False,0,282,
+baguette,,,,,,,,False,0,279,
+long grain white rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,277,cajun_creole
+saffron thread,,,,,,,,False,0,277,spanish;moroccan
+creole seasoning,,,,,,,,False,0,276,cajun_creole
+sweetened condensed milk,Beverage,dairy,Milk,3.15,8.95,628.2,10.65,False,1,275,brazilian
+asparagus,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,272,
+pasta sauce,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,272,
+peache,,,,,,,,False,0,272,southern_us
+mango,Fruit,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,271,
+taco seasoning,,,,,,,,False,0,271,mexican
+romaine lettuce,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,270,
+apple cider vinegar,Sauce/Powder/Dressing,fruit,Apples,0.43,0.63,180.1,1.45,True,0,268,
+feta cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,268,greek
+andouille sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,267,cajun_creole
+russet potato,Plant/Vegetable,starch,Potatoes,0.46,0.88,59.1,3.48,True,0,266,irish
+unsweetened cocoa powder,Sauce/Powder/Dressing,treat,Dark Chocolate,46.65,68.96,540.6,87.08,False,0,266,
+shaoxing wine,,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,264,chinese
+mint leave,,,,,,,,False,0,263,vietnamese
+peanut butter,Sauce/Powder/Dressing,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,261,thai
+star anise,Plant/Vegetable,,,,,,,False,0,259,vietnamese
+flank steak,,,,,,,,False,0,258,
+baby spinach,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,257,
+chinese five-spice powder,,,,,,,,False,0,253,chinese
+refried bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,253,
+yoghurt,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,251,indian
+linguine,,,,,,,,False,0,250,
+brown rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,246,
+coriander powder,,,,,,,,False,0,246,indian
+broccoli,Plant/Vegetable,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,241,
+golden raisin,,,,,,,,False,0,240,moroccan
+roasted red pepper,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,238,
+lasagna noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,235,
+monterey jack,,,,,,,,False,0,234,
+banana,Fruit,fruit,Bananas,0.86,1.93,114.5,3.29,True,0,233,brazilian;jamaican
+coconut oil,,,,,,,,False,0,231,
+strawberry,Plant/Vegetable,fruit,Berries & Grapes,1.53,2.41,419.6,6.12,True,0,231,
+evaporated milk,Dairy,dairy,Milk,3.15,8.95,628.2,10.65,False,1,230,filipino
+thyme leave,,,,,,,,False,0,230,
+marinara sauce,,,,,,,,False,0,229,
+red wine,Beverage Alcoholic,alcohol,Wine,1.79,1.78,78.9,4.57,True,0,229,
+shortening,Dairy,,,,,,,False,0,229,
+grape tomato,,fruit,Berries & Grapes,1.53,2.41,419.6,6.12,True,0,228,
+cauliflower,Flower,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,227,indian
+part-skim mozzarella cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,227,
+roma tomato,,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,227,
+lamb,Meat/Animal Product,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,226,greek;moroccan
+napa cabbage,,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,226,korean
+lemon wedge,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,225,
+margarine,Beverage Alcoholic,,,,,,,False,0,225,
+noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,225,
+green olive,,,,,,,,False,0,223,moroccan
+thai chile,,,,,,,,False,0,223,vietnamese;thai
+green pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,222,
+tortilla,Cereal/Crop/Bean,grain,Maize,1.7,2.94,215.7,4.03,True,1,222,
+corn syrup,,grain,Maize,1.7,2.94,215.7,4.03,True,1,221,
+rice wine,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,221,korean;chinese
+red chili powder,,,,,,,,False,0,220,indian
+cashew nut,Cereal/Crop/Bean,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,218,indian
+shiitake mushroom,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,218,japanese
+yukon gold potato,,starch,Potatoes,0.46,0.88,59.1,3.48,True,0,218,
+tomato purée,,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,217,
+beer,Beverage Alcoholic,,,,,,,False,0,216,irish
+lemon peel,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,216,
+wheat flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,215,irish
+bacon slice,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,212,
+pineapple,Fruit,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,211,
+kalamata olive,,,,,,,,False,0,209,greek
+green cabbage,,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,208,
+baking potato,,starch,Potatoes,0.46,0.88,59.1,3.48,True,0,206,
+saffron,Cereal/Crop/Bean,,,,,,,False,0,206,moroccan
+broccoli floret,Plant/Vegetable,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,205,
+vegetable,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,205,
+water chestnut,Nut/Seed,,,,,,,False,0,205,chinese
+cannellini bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,203,
+pinto bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,202,
+dark sesame oil,,,,,,,,False,0,201,korean
+bourbon whiskey,,,,,,,,False,0,199,
+bread,Bakery/Dessert/Snack,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,199,
+sausage,Meat/Animal Product,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,198,
+black-eyed pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,196,
+kalamata,,,,,,,,False,0,196,greek
+vegetable stock,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,196,
+anchovy fillet,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,193,
+apricot,Fruit,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,193,moroccan
+bread flour,Bakery/Dessert/Snack,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,193,
+chipotles in adobo,,,,,,,,False,0,193,
+self rising flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,193,
+couscous,Dish/End Product,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,192,moroccan
+french bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,192,
+grit,,,,,,,,False,0,192,
+guacamole,,,,,,,,False,0,191,
+spice,,,,,,,,False,0,191,
+unsweetened coconut milk,,,,,,,,False,0,191,thai
+kernel corn,,grain,Maize,1.7,2.94,215.7,4.03,True,1,190,
+english cucumber,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,189,
+italian sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,189,
+lettuce leave,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,189,vietnamese
+unbleached flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,187,
+yeast,,,,,,,,False,0,186,
+meat,Meat/Animal Product,,,,,,,False,0,184,
+tabasco pepper sauce,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,184,cajun_creole
+chili sauce,,,,,,,,False,0,183,
+mustard,Sauce/Powder/Dressing,,,,,,,False,0,183,
+snow pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,183,
+mussel,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,181,spanish
+taco seasoning mix,,,,,,,,False,0,181,
+apple,Fruit,fruit,Apples,0.43,0.63,180.1,1.45,True,0,179,
+cake flour,Cereal/Crop/Bean,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,179,
+jack cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,178,
+pancetta,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,178,
+penne pasta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,178,
+thai basil,,,,,,,,False,0,178,vietnamese;thai
+kidney bean,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,175,
+roasted peanut,,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,175,thai;vietnamese
+stewed tomato,,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,175,
+butternut squash,Plant/Vegetable,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,174,
+tarragon,Plant/Vegetable,,,,,,,False,0,174,
+mexican cheese blend,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,173,
+raspberry,Fruit,fruit,Berries & Grapes,1.53,2.41,419.6,6.12,True,0,171,
+salmon fillet,Seafood,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,171,
+brandy,Beverage Alcoholic,,,,,,,False,0,169,
+peppercorn,,,,,,,,False,0,168,filipino
+collard green,,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,167,
+vanilla bean,,,,,,,,False,0,167,
+provolone cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,166,
+ice water,,,,,,,,False,0,164,
+semisweet chocolate,Bakery/Dessert/Snack,treat,Dark Chocolate,46.65,68.96,540.6,87.08,False,0,164,
+marjoram,Plant/Vegetable,,,,,,,False,0,163,
+beef stock,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,160,
+ice,ETC,,,,,,,False,0,160,brazilian
+sherry vinegar,,,,,,,,False,0,160,spanish
+cream of tartar,Dairy,,,,,,,False,0,159,
+fettucine,,,,,,,,False,0,159,
+asian fish sauce,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,158,vietnamese;thai
+scallop,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,158,
+wonton wrapper,Cereal/Crop/Bean,,,,,,,False,0,158,
+lard,,,,,,,,False,0,157,
+pecorino romano cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,157,
+pizza dough,,,,,,,,False,0,157,
+herb,,,,,,,,False,0,156,
+poblano chile,,,,,,,,False,0,155,
+cardamom pod,,,,,,,,False,0,154,indian
+dry mustard,Cereal/Crop/Bean,,,,,,,False,0,152,
+jasmine rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,152,thai
+chipotle chile,,,,,,,,False,0,150,
+daikon,,,,,,,,False,0,150,vietnamese;korean
+polenta,,grain,Maize,1.7,2.94,215.7,4.03,True,1,148,
+crème fraîche,,,,,,,,False,0,145,
+panko breadcrumb,Bakery/Dessert/Snack,,,,,,,False,0,144,
+ancho chile pepper,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,143,
+cotija,,,,,,,,False,0,143,
+currant,Plant/Vegetable,,,,,,,False,0,142,british
+gochujang base,,,,,,,,False,0,142,korean
+szechwan peppercorn,,,,,,,,False,0,142,chinese
+pimento,,,,,,,,False,0,141,
+queso fresco,,,,,,,,False,0,141,
+bittersweet chocolate,Bakery/Dessert/Snack,treat,Dark Chocolate,46.65,68.96,540.6,87.08,False,0,140,
+parsley sprig,,,,,,,,False,0,140,
+smoked sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,139,cajun_creole
+vegetable shortening,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,138,
+bamboo shoot,Plant/Vegetable,,,,,,,False,0,137,
+lime zest,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,137,
+salsa verde,,,,,,,,False,0,135,
+red cabbage,,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,134,
+sweet paprika,,,,,,,,False,0,134,moroccan
+chicken wing,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,133,
+kaffir lime leave,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,133,thai
+tequila,,,,,,,,False,0,133,
+chinese rice wine,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,131,chinese
+lentil,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,131,
+white bread,Bakery/Dessert/Snack,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,131,
+caster sugar,Sauce/Powder/Dressing,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,130,
+garlic chili sauce,,,,,,,,False,0,130,
+ice cube,ETC,,,,,,,False,0,130,
+rice flour,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,130,
+chili paste,,,,,,,,False,0,129,
+dashi,,,,,,,,False,0,128,japanese
+thai red curry paste,,,,,,,,False,0,127,thai
+molasses,Cereal/Crop/Bean,,,,,,,False,0,126,
+pork belly,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,124,filipino
+chili oil,,,,,,,,False,0,123,
+horseradish,Plant/Vegetable,,,,,,,False,0,123,
+palm sugar,,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,122,thai
+red curry paste,,,,,,,,False,0,122,thai
+poblano pepper,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,121,
+chile powder,,,,,,,,False,0,120,
+bok choy,,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,119,
+ginger paste,,,,,,,,False,0,119,
+granny smith apple,Fruit,fruit,Apples,0.43,0.63,180.1,1.45,True,0,119,
+pork sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,119,
+crawfish,,,,,,,,False,0,118,cajun_creole
+italian bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,118,
+chicken leg,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,117,
+greek style yogurt,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,117,greek
+lump crab meat,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,117,
+dark rum,,,,,,,,False,0,116,jamaican
+egg noodle,,protein,Eggs,4.67,6.27,577.7,21.76,False,2,116,
+low-fat yogurt,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,116,
+nori,,,,,,,,False,0,115,japanese
+date,Fruit,,,,,,,False,0,113,moroccan
+turnip,Plant/Vegetable,vegetable,Root Vegetables,0.43,0.33,28.4,1.61,True,0,113,
+black mustard seed,,,,,,,,False,0,112,
+kimchi,,,,,,,,False,0,112,korean
+sweet chili sauce,,,,,,,,False,0,112,thai
+bean,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,111,
+paneer,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,110,
+red lentil,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,110,
+catfish fillet,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,109,
+sausage casing,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,109,
+clam,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,108,
+green tomato,,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,108,
+thai fish sauce,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,108,thai
+beet,,vegetable,Root Vegetables,0.43,0.33,28.4,1.61,True,0,107,russian
+cottage cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,107,
+swiss cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,107,
+curry paste,,,,,,,,False,0,106,
+pastry puff sheet,,,,,,,,False,0,106,
+pear,Fruit,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,105,
+pistachio,Nut/Seed,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,105,
+prawn,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,105,
+sugar pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,104,
+bow-tie pasta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,103,
+chorizo sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,103,spanish
+cornflour,,,,,,,,False,0,103,
+chicken piece,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,100,
+leave,,,,,,,,False,0,100,
+lemon grass,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,100,thai
+red kidney bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,100,
+gruyere cheese,Dairy,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,99,
+seasoned bread crumb,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,98,
+rum,Beverage Alcoholic,,,,,,,False,0,97,jamaican
+fish,Seafood,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,96,
+white bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,95,
+chicken drumstick,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,94,
+cognac,,,,,,,,False,0,94,
+wheat tortilla,,grain,Maize,1.7,2.94,215.7,4.03,True,1,94,
+blanched almond,,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,93,
+corn husk,,grain,Maize,1.7,2.94,215.7,4.03,True,1,93,
+rice vermicelli,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,93,vietnamese
+clam juice,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,92,
+leg of lamb,,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,92,
+orzo,,,,,,,,False,0,91,
+elbow macaroni,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,90,
+tamari soy sauce,,,,,,,,False,0,90,
+cranberry,Fruit,fruit,Berries & Grapes,1.53,2.41,419.6,6.12,True,0,89,
+oyster,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,88,
+amchur,,,,,,,,False,0,87,
+lamb shoulder,,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,87,
+baby bok choy,,vegetable,Brassicas,0.51,0.55,119.4,5.01,True,0,86,
+green cardamom,,,,,,,,False,0,86,
+quickcooking grit,,,,,,,,False,0,86,
+white cornmeal,,grain,Maize,1.7,2.94,215.7,4.03,True,1,86,
+galangal,,,,,,,,False,0,85,thai
+mung bean sprout,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,85,
+pearl onion,,vegetable,Onions & Leeks,0.5,0.39,14.3,3.24,True,0,85,
+squid,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,85,
+tamarind paste,,,,,,,,False,0,84,
+cream of chicken soup,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,83,
+cream style corn,,grain,Maize,1.7,2.94,215.7,4.03,True,1,83,
+tomato juice,,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,83,
+caraway seed,,,,,,,,False,0,82,
+low-fat buttermilk,,,,,,,,False,0,82,
+pineapple juice,Beverage,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,82,
+prune,,,,,,,,False,0,81,
+sushi rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,81,japanese
+veal,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,81,
+bonito flake,,,,,,,,False,0,80,japanese
+green cardamom pod,,,,,,,,False,0,80,
+pasta shell,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,80,
+sherry,,,,,,,,False,0,79,
+chicken bouillon,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,78,
+red bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,78,
+skimmed chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,78,
+sweet italian sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,78,
+coconut cream,,,,,,,,False,0,77,
+fish fillet,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,77,
+white sesame seed,,,,,,,,False,0,76,
+condensed milk,Dairy,dairy,Milk,3.15,8.95,628.2,10.65,False,1,74,
+asafoetida,,,,,,,,False,0,73,
+fenugreek seed,,,,,,,,False,0,73,
+miso paste,,,,,,,,False,0,73,japanese
+superfine sugar,,sweetener,Cane Sugar,3.2,2.04,620.1,16.92,False,0,73,
+tilapia fillet,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,73,
+chorizo,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,72,
+dry roasted peanut,,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,72,
+egg substitute,,protein,Eggs,4.67,6.27,577.7,21.76,False,2,72,
+beef ribs short,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,71,
+lower sodium chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,71,
+reduced-fat milk,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,71,
+sweet corn,,grain,Maize,1.7,2.94,215.7,4.03,True,1,71,
+white miso,,,,,,,,False,0,71,japanese
+cachaca,,,,,,,,False,0,70,brazilian
+corn flour,,grain,Maize,1.7,2.94,215.7,4.03,True,1,70,
+poppy seed,Nut/Seed,,,,,,,False,0,70,
+turkey breast,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,70,
+masala,,,,,,,,False,0,69,
+rice paper,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,69,vietnamese
+tomato ketchup,,vegetable,Tomatoes,2.09,0.8,369.8,7.51,False,0,69,
+parsnip,Plant/Vegetable,vegetable,Root Vegetables,0.43,0.33,28.4,1.61,True,0,68,
+soba noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,68,
+urad dal,,,,,,,,False,0,68,
+anchovy paste,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,67,
+phyllo dough,Cereal/Crop/Bean,,,,,,,False,0,67,
+pork butt,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,67,
+bacon dripping,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,66,
+konbu,,,,,,,,False,0,66,japanese
+beef tenderloin,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,65,
+chicken liver,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,65,
+creole mustard,,,,,,,,False,0,65,
+halibut fillet,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,65,
+udon,,,,,,,,False,0,64,
+preserved lemon,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,63,moroccan
+salami,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,63,
+semolina,Plant/Vegetable,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,63,
+condensed cream of chicken soup,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,62,
+duck,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,62,
+littleneck clam,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,62,
+poultry seasoning,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,62,
+short-grain rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,62,
+smoked ham hock,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,62,
+tahini,,,,,,,,False,0,62,
+gruyère cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,61,
+roasting chicken,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,61,
+salmon,Seafood,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,61,
+spring roll wrapper,,,,,,,,False,0,61,
+bird chile,,,,,,,,False,0,60,
+cocoa powder,Sauce/Powder/Dressing,treat,Dark Chocolate,46.65,68.96,540.6,87.08,False,0,60,
+manchego cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,60,
+ramen noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,60,
+seasoned rice wine vinegar,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,60,
+fish stock,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,59,
+sausage link,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,59,
+semolina flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,59,
+dry roast peanut,,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,58,
+seaweed,,,,,,,,False,0,58,
+egg roll wrapper,,protein,Eggs,4.67,6.27,577.7,21.76,False,2,57,
+pepper flake,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,57,
+italian turkey sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,56,
+shrimp paste,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,56,
+thick-cut bacon,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,56,
+smoked salmon,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,55,
+anchovy,Seafood,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,54,
+silken tofu,,protein,Tofu,3.16,3.52,148.6,6.16,False,0,54,
+pork loin chop,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,53,
+cod fillet,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,52,
+bottled clam juice,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,51,
+chicken bouillon granule,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,51,
+chickpea flour,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,51,
+malt vinegar,,,,,,,,False,0,51,
+puff pastry,,,,,,,,False,0,51,
+spanish chorizo,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,51,spanish
+bread slice,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,50,
+gari,,,,,,,,False,0,50,
+great northern bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,50,
+lobster,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,50,
+sourdough bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,50,
+thai green curry paste,,,,,,,,False,0,50,
+tuna,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,50,
+file powder,,,,,,,,False,0,49,
+rice sticks noodle,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,49,
+tapioca flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,49,
+whole-milk yogurt,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,49,
+bone-in chicken breast,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,48,
+country ham,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,48,
+lamb shank,,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,48,
+enokitake,,,,,,,,False,0,47,
+eye steak,,,,,,,,False,0,47,
+miso,Sauce/Powder/Dressing,,,,,,,False,0,47,
+pita,,,,,,,,False,0,47,
+sodium chicken stock,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,47,
+tuna steak,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,47,
+bean paste,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,46,
+black sesame seed,,,,,,,,False,0,46,
+chicken stock cube,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,46,
+country bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,46,
+green curry paste,,,,,,,,False,0,46,
+lime leave,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,46,
+scotch bonnet chile,,,,,,,,False,0,46,jamaican
+white sandwich bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,46,
+beef stew meat,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,45,
+oven-ready lasagna noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,45,
+asian pear,,fruit,Other Fruit,1.05,0.89,153.5,2.43,True,0,44,korean
+chinese egg noodle,,protein,Eggs,4.67,6.27,577.7,21.76,False,2,44,
+ham hock,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,44,
+ras el hanout,,,,,,,,False,0,44,moroccan
+greek seasoning,,,,,,,,False,0,43,
+bone in chicken thigh,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,42,
+chicken finger,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,42,
+crusty bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,42,
+dill pickle,,,,,,,,False,0,42,
+fava bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,42,
+harissa,,,,,,,,False,0,42,moroccan
+simple syrup,,,,,,,,False,0,42,
+chicken cutlet,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,41,
+dark corn syrup,,grain,Maize,1.7,2.94,215.7,4.03,True,1,41,
+shell-on shrimp,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,41,
+sodium beef broth,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,41,
+almond flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,40,
+double cream,,,,,,,,False,0,40,
+homemade chicken stock,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,40,
+lima bean,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,40,
+pita bread,Bakery/Dessert/Snack,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,40,
+glasses noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,39,
+less sodium beef broth,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,39,
+wasabi paste,,,,,,,,False,0,39,
+bread dough,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,38,
+cod,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,38,
+corn tortilla chip,,grain,Maize,1.7,2.94,215.7,4.03,True,1,38,
+crab,Seafood,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,38,
+fillet red snapper,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,38,
+pork roast,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,38,
+pork shoulder roast,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,38,
+self-rising cornmeal,,grain,Maize,1.7,2.94,215.7,4.03,True,1,38,
+tapioca starch,,starch,Cassava,1.32,1.81,0.0,0.69,True,0,38,
+vietnamese fish sauce,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,38,
+baby corn,,grain,Maize,1.7,2.94,215.7,4.03,True,1,37,
+berry,Fruit,fruit,Berries & Grapes,1.53,2.41,419.6,6.12,True,0,37,
+macaroni,Cereal/Crop/Bean,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,37,
+orange flower water,,fruit,Citrus Fruit,0.39,0.86,82.7,2.24,True,0,37,
+range egg,,protein,Eggs,4.67,6.27,577.7,21.76,False,2,37,
+salt pork,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,37,
+bean thread,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,36,
+fermented black bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,36,
+pickle,,,,,,,,False,0,36,
+spaghetti squash,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,36,
+chop pork,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,35,
+spanish paprika,,,,,,,,False,0,35,
+beef shank,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,34,
+duck breast,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,34,
+mung bean,Cereal/Crop/Bean,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,34,
+powdered milk,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,34,
+soba,,,,,,,,False,0,34,
+baby lima bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,33,
+crab meat,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,33,
+mexican chorizo,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,33,
+mixed spice,,,,,,,,False,0,33,
+orzo pasta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,33,
+oyster mushroom,Fungus,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,33,
+rice cake,Bakery/Dessert/Snack,grain,Rice,4.45,2.8,2248.4,35.07,False,4,33,
+roast peanut,,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,33,
+rolled oat,Cereal/Crop/Bean,grain,Oatmeal,2.48,7.6,482.4,11.23,False,3,33,
+smoked bacon,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,33,
+wheat spaghetti,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,33,
+beef bouillon,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,32,
+chow mein noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,32,
+chunky peanut butter,,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,32,
+corned beef,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,32,
+sticky rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,32,
+wasabi,Sauce/Powder/Dressing,,,,,,,False,0,32,
+baked tortilla chip,,grain,Maize,1.7,2.94,215.7,4.03,True,1,31,
+bay scallop,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,31,
+black bean sauce,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,31,
+corn chip,Bakery/Dessert/Snack,grain,Maize,1.7,2.94,215.7,4.03,True,1,31,
+habanero pepper,,vegetable,Other Vegetables,0.53,0.38,102.5,2.27,True,0,31,
+irish whiskey,,,,,,,,False,0,31,irish
+pearl barley,,grain,Barley,1.18,1.11,17.1,2.33,True,0,31,
+store bought sodium chicken stock,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,31,
+beef stock cube,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,30,
+breakfast sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,30,
+fat-free chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,30,
+fettuccine pasta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,30,
+glutinous rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,30,
+gochugaru,,,,,,,,False,0,30,
+golden syrup,,,,,,,,False,0,30,
+milk chocolate,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,30,
+pork rib,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,30,
+sweet rice flour,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,30,
+wheat pastry flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,30,
+white flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,30,
+beef tenderloin steak,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,29,
+brown lentil,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,29,
+chicken breast tender,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,29,
+genoa salami,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,29,
+japanese soy sauce,,,,,,,,False,0,29,
+navy bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,29,
+tilapia,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,29,
+chili bean paste,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,28,
+lo mein noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,28,
+milk yoghurt,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,28,
+sauerkraut,,,,,,,,False,0,28,
+serrano ham,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,28,
+short rib,,,,,,,,False,0,28,
+shrimp uncook,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,28,
+chinese sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,27,
+roasted sesame seed,,,,,,,,False,0,27,
+soy milk,,dairy,Soy milk,0.98,0.66,27.8,1.06,True,0,27,
+tiger prawn,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,27,
+wheat,Cereal/Crop/Bean,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,27,
+wheat bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,27,
+corn mix muffin,,grain,Maize,1.7,2.94,215.7,4.03,True,1,26,
+glutinous rice flour,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,26,
+guinness beer,,,,,,,,False,0,26,
+halibut,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,26,
+pork baby back rib,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,26,
+pork shoulder boston butt,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,26,
+stout,,,,,,,,False,0,26,
+veal shank,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,26,
+yellow split pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,26,
+butter bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,25,
+chicken leg quarter,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,25,
+chili bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,25,
+pork sparerib,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,25,
+raspberry jam,,fruit,Berries & Grapes,1.53,2.41,419.6,6.12,True,0,25,
+bulgur,Dish/End Product,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,24,
+center cut pork chop,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,24,
+loin pork roast,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,24,
+mutton,Meat/Animal Product,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,24,
+rice stick,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,24,
+shrimp stock,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,24,
+bacon grease,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,23,
+chicken thigh fillet,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,23,
+codfish,,,,,,,,False,0,23,
+dog,,,,,,,,False,0,23,
+lamb stock,,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,23,
+stewing beef,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,23,
+white corn tortilla,,grain,Maize,1.7,2.94,215.7,4.03,True,1,23,
+almond milk,,nut_seed,Nuts,0.43,12.96,4133.8,19.15,True,0,22,
+canadian bacon,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,22,
+chicken tenderloin,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,22,
+chinese noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,22,
+irish cream liqueur,,,,,,,,False,0,22,
+jamaican jerk season,,,,,,,,False,0,22,
+kelp,Seafood,,,,,,,False,0,22,
+korean chile flake,,,,,,,,False,0,22,
+lamb loin chop,,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,22,
+lamb stew meat,,protein,Lamb & Mutton,39.72,369.81,1802.8,97.13,False,6,22,
+low-sodium fat-free chicken broth,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,22,
+red snapper,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,22,
+yardlong bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,22,
+bread ciabatta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,21,
+buckwheat flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,21,
+harissa paste,,,,,,,,False,0,21,
+long grain brown rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,21,
+medium-grain rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,21,
+pita bread round,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,21,
+sweet rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,21,
+veal cutlet,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,21,
+vietnamese coriander,,,,,,,,False,0,21,
+yellow corn,,grain,Maize,1.7,2.94,215.7,4.03,True,1,21,
+beef roast,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,20,
+chicken sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,20,
+deli ham,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,20,
+edamame bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,20,
+liver,,,,,,,,False,0,20,
+oat,Cereal/Crop/Bean,grain,Oatmeal,2.48,7.6,482.4,11.23,False,3,20,
+peanut sauce,,protein,Groundnuts,3.23,9.11,1852.3,14.14,False,3,20,
+soybean sprout,,,,,,,,False,0,20,
+wide rice noodle,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,20,
+wild rice,Cereal/Crop/Bean,grain,Rice,4.45,2.8,2248.4,35.07,False,4,20,
+beef chuck roast,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,19,
+beef steak,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,19,
+catfish,Seafood,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,19,
+ham steak,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,19,
+hearts of palm,,,,,,,,False,0,19,
+japanese rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,19,
+quick-cooking oat,,grain,Oatmeal,2.48,7.6,482.4,11.23,False,3,19,
+sweet pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,19,
+vermicelli noodle,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,19,
+bone in skin on chicken thigh,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,18,
+chocolate sprinkle,,treat,Dark Chocolate,46.65,68.96,540.6,87.08,False,0,18,
+corn bread,,grain,Maize,1.7,2.94,215.7,4.03,True,1,18,
+fryer chicken,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,18,
+garden pea,,protein,Peas,0.98,7.46,396.6,7.52,True,0,18,
+green lentil,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,18,
+imitation crab meat,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,18,
+long bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,18,
+mild italian sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,18,
+no-salt-added black bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,18,
+ragu world style pasta sauc,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,18,
+red kidnei bean,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,18,
+roast beef,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,18,
+sardine,,protein,Fish (farmed),13.63,8.41,3691.3,235.12,False,6,18,
+stilton cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,18,
+suet,,,,,,,,False,0,18,
+turkey kielbasa,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,18,
+wheat pasta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,18,
+applewood smoked bacon,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,17,
+bean sauce,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,17,
+calamansi juice,,,,,,,,False,0,17,
+chili bean sauce,,protein,Other Pulses,1.79,15.57,435.7,17.08,True,1,17,
+crab boil,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,17,
+ditalini pasta,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,17,
+maida flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,17,
+tempeh,,protein,Tofu,3.16,3.52,148.6,6.16,False,0,17,
+wheat breadcrumb,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,17,
+white rice flour,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,17,
+barbecued pork,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,16,
+beef bouillon granule,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,16,
+calamari,,protein,Prawns (farmed),26.87,2.97,3515.4,227.22,False,4,16,
+center cut loin pork chop,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,16,
+chicken part,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,16,
+coconut flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,16,
+corn grit,,grain,Maize,1.7,2.94,215.7,4.03,True,1,16,
+duck drumstick,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,16,
+evaporated skim milk,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,16,
+lumpia wrapper,,,,,,,,False,0,16,
+smoked turkey,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,16,
+strong white bread flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,16,
+turkey sausage,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,16,
+vanilla yogurt,,dairy,Milk,3.15,8.95,628.2,10.65,False,1,16,
+wheat germ,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,16,
+white corn,,grain,Maize,1.7,2.94,215.7,4.03,True,1,16,
+baked ham,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,15,
+beef consomme,,protein,Beef (beef herd),99.48,326.21,1451.2,301.41,False,6,15,
+bone-in pork chop,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,15,
+brown basmati rice,,grain,Rice,4.45,2.8,2248.4,35.07,False,4,15,
+calamansi,,,,,,,,False,0,15,
+chicken base,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,15,
+country white bread,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,15,
+farmer cheese,,dairy,Cheese,23.88,87.79,5605.2,98.37,False,0,15,
+pork shoulder butt,,protein,Pig Meat,12.31,17.36,1795.8,76.38,False,6,15,
+stone-ground cornmeal,,grain,Maize,1.7,2.94,215.7,4.03,True,1,15,
+turkey meat,,protein,Poultry Meat,9.87,12.22,660.0,48.7,False,4,15,
+açai,,,,,,,,False,0,14,
+soybean paste,,,,,,,,False,0,14,
+manioc flour,,grain,Wheat & Rye,1.57,3.85,647.5,7.16,True,1,12,
+palm oil,,,,,,,,False,0,12,
+granola,,,,,,,,False,0,11,
