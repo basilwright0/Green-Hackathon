@@ -28,7 +28,7 @@ DIST = ROOT / "data" / "dist"
 DIST.mkdir(parents=True, exist_ok=True)
 HDRS = {"User-Agent": "green-hackathon/0.1"}
 
-TOP_N_PER_CUISINE = 100
+TOP_N_PER_CUISINE = 150   # deeper per-cuisine tail -> broader non-Western coverage
 MAX_SUBS = 6
 CUISINE_SHARE_MIN = 0.04   # ingredient "belongs" to a cuisine if >=4% of its recipes use it
 
@@ -187,6 +187,9 @@ def main():
     norm = json.loads((PROC / "name_normalization.json").read_text(encoding="utf-8"))
     impacts = load_owid_impacts()
     fg_cats = load_fg_categories()
+    nutr_path = RAW / "usda" / "nutrition.json"
+    nutrition = json.loads(nutr_path.read_text(encoding="utf-8")) if nutr_path.exists() else {}
+    print(f"  USDA nutrition: {len(nutrition)} classes")
 
     # raw -> canonical
     raw2canon = {raw: canonicalize(n) for raw, n in norm.items()}
@@ -237,8 +240,12 @@ def main():
             "impact": {k: round(v, 3) for k, v in imp.items()} if imp else None,
             "impact_source": "Poore & Nemecek 2018 (OWID)" if imp else None,
             "low_impact": bool(imp and imp["ghg"] < R.LOW_IMPACT_GHG),
-            "cost_tier": R.COST_TIER_BY_ENTITY.get(ic) if ic else None,
-            "nutrition": R.NUTRITION_BY_ENTITY.get(ic) if ic else None,
+            "cost_usd_per_kg": R.COST_USD_PER_KG_BY_ENTITY.get(ic) if ic else None,
+            "cost_tier": R.cost_tier_from_price(R.COST_USD_PER_KG_BY_ENTITY.get(ic)) if ic else None,
+            "cost_source": R.COST_SOURCE if (ic in R.COST_USD_PER_KG_BY_ENTITY) else None,
+            "nutrition": (nutrition.get(ic) or R.NUTRITION_BY_ENTITY.get(ic)) if ic else None,
+            "nutrition_source": ("USDA SR" if ic in nutrition else
+                                 ("illustrative" if ic and R.NUTRITION_BY_ENTITY.get(ic) else None)),
             "global_freq": global_df[name],
             "cuisines": [c for c, _ in cuisines[:6]],
             "substitutes": [],
@@ -332,7 +339,8 @@ def main():
                 "ghg_pct": red.get("ghg"), "land_pct": red.get("land"),
                 "water_pct": red.get("water"), "eutroph_pct": red.get("eutroph"),
                 "composite_pct": round(comp, 1), "fit": fit, "fit_src": fit_src,
-                "cost_tier": R.COST_TIER_BY_ENTITY.get(cand_ic),
+                "cost_usd_per_kg": R.COST_USD_PER_KG_BY_ENTITY.get(cand_ic),
+                "cost_tier": R.cost_tier_from_price(R.COST_USD_PER_KG_BY_ENTITY.get(cand_ic)),
                 "cuisines": ing[rid]["cuisines"],
             })
         cands.sort(key=lambda c: (-c["composite_pct"], -c["fit"]))
@@ -356,9 +364,11 @@ def main():
             "category_source": "FlavorGraph (Park et al. 2020)",
             "cuisine_source": "Kaggle What's Cooking (Yummly)",
             "flavor_similarity": "FlavorGraph graph cosine (shared compounds + co-occurrence); recipe-co-occurrence fallback",
+            "nutrition_source": "USDA National Nutrient Database (SR), per 100g",
+            "cost_source": R.COST_SOURCE,
             "disclaimers": [
                 "Impact values are GLOBAL AVERAGES; producer variance is large. Show ranges in UI.",
-                "cost_tier and nutrition are ILLUSTRATIVE placeholders — replace with USDA data.",
+                "Nutrition is USDA SR per 100g; cost is USDA ERS / BLS US average retail (~2024), point-in-time.",
                 "Substitutes are generated only within curated swap groups (protein/milk/grain).",
                 "Pesticide data is not included (no clean per-ingredient source).",
             ],

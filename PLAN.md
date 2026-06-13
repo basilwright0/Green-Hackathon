@@ -118,7 +118,9 @@ This is unglamorous but it is where most real engineering time should go. It is 
 - [x] Mapping → 38 Poore & Nemecek classes (curated rules in `build/refdata.py`)
 - [x] Precomputed substitutes + flavor similarity; serialized to 44 KB gzipped JSON; 22/22 tests pass
 - [x] Real **FlavorGraph flavor-fit** wired in (from the Apache-2.0 graph CSVs, not the pickle) + UI sort toggle
-- [ ] _Follow-ups:_ real USDA cost/nutrition; broaden non-Western coverage; quantity-aware totals
+- [x] Real **USDA nutrition** (SR, per 100g) + real **USDA-ERS/BLS cost** (USD/kg), surfaced in the UI
+- [x] Broadened **non-Western coverage** → 88–96% per cuisine (non-Western now best-covered)
+- [ ] _Follow-ups:_ region-specific impact factors; second link-import site; photo/OCR input
 
 **Phase 1 — Substitution engine**
 - [ ] Wire ingredient parser (`ingredient-parser-nlp`)
@@ -131,7 +133,8 @@ This is unglamorous but it is where most real engineering time should go. It is 
 - [x] Click an ingredient → expand greener alternatives, ordered most eco-friendly first
 - [x] Cuisine selector (tags cuisine-appropriate swaps)
 - [x] Verified live in-browser (Playwright): example recipe → beef → 6 ranked swaps
-- [ ] _Stretch:_ photo/OCR input; quantity-aware totals
+- [x] **Quantity-aware totals** — whole-recipe footprint + greenest-swap saving + per-serving (Servings input)
+- [ ] _Stretch:_ photo/OCR input
 
 **Phase 3 — Polish for judging**
 - [ ] Cost + health co-benefits surfaced prominently (Equitable)

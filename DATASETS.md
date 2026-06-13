@@ -88,10 +88,12 @@ _Last verified: 2026-06-13. Prioritize open, freely-downloadable, hackathon-usab
 
 | Dataset | Contains | Access | URL |
 |---|---|---|---|
-| **USDA ERS Purchase-to-Plate** | **Price per ingredient**, linked to nutrition | ✅ free (US-centric) | https://www.ers.usda.gov/data-products/purchase-to-plate |
-| **USDA FoodData Central** | Full nutrient panels per food | ✅ free API (US-centric) | https://fdc.nal.usda.gov/ |
+| **USDA National Nutrient DB (SR)** — _used for nutrition_ | kcal / protein / fibre per 100g, ~8.6k foods | ✅ free, via Kaggle (`haithemhermessi/usda-national-nutrient-database`) | https://fdc.nal.usda.gov/ |
+| **USDA FoodData Central API** | Live nutrient lookup | ⚠️ `DEMO_KEY` works but hourly cap is very low; personal key for volume | https://fdc.nal.usda.gov/api-key-signup/ |
+| **USDA ERS + US BLS average retail price** — _used for cost_ | USD/kg national-average retail (produce = ERS; meat/dairy/grains = BLS Average Price Data) | ✅ free, published tables (compiled, ~2024) | https://www.bls.gov/cpi/data.htm |
+| **USDA ERS Purchase-to-Plate** | Price per ingredient (FNDDS-keyed) | ✅ free but heavy Excel mapping | https://www.ers.usda.gov/data-products/purchase-to-plate |
 
-These cover the **cost** and **health** co-benefits that drive the Equitable score (see [PLAN.md §5](PLAN.md)).
+**In the build:** nutrition comes from the USDA SR table (`build/05_fetch_usda_nutrition.py`, one match per impact class); cost is a compiled USD/kg table from USDA ERS + BLS averages (`build/refdata.py`). Both drive the **cost** and **health** co-benefits behind the Equitable score (see [PLAN.md §5](PLAN.md)). _Note: the FDC API `DEMO_KEY` is rate-limited too aggressively for a full pull, hence the SR table route._
 
 ---
 

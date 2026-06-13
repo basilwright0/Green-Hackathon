@@ -61,6 +61,17 @@ SYNONYMS = {
     "soymilk": "soy milk", "soya milk": "soy milk",
     "whole milk": "milk", "skim milk": "milk", "2% milk": "milk",
     "low-fat milk": "milk", "milk": "milk",
+    # --- non-Western staples (broaden Universality) ---
+    "basmati rice": "rice", "jasmine rice": "rice", "brown rice": "rice",
+    "white rice": "rice", "long grain rice": "rice", "long-grain rice": "rice",
+    "sushi rice": "rice", "arborio rice": "rice",
+    "dal": "lentil", "dhal": "lentil", "daal": "lentil", "toor dal": "lentil",
+    "masoor dal": "lentil", "red lentil": "lentil", "lentils": "lentil",
+    "chana": "chickpea", "kabuli chana": "chickpea",
+    "moong": "mung bean", "moong dal": "mung bean",
+    "soya bean": "soybean", "soya beans": "soybean", "soybeans": "soybean",
+    "pak choi": "bok choy", "napa cabbage": "napa cabbage",
+    "spring greens": "collard greens",
 }
 
 # simple plural -> singular helpers (applied if singular looks safe)
@@ -81,7 +92,7 @@ IMPACT_RULES = [
     (["egg"], "Eggs"),
     # --- plant protein ---
     (["tofu", "tempeh"], "Tofu"),
-    (["lentil", "chickpea"], "Other Pulses"),
+    (["lentil", "chickpea", "edamame", "soybean", "mung bean", "dal"], "Other Pulses"),
     (["bean"], "Other Pulses"),  # black/kidney/pinto/etc (after green-bean caveat below)
     (["pea"], "Peas"),
     (["peanut", "groundnut"], "Groundnuts"),
@@ -95,9 +106,9 @@ IMPACT_RULES = [
     (["oat", "oatmeal"], "Oatmeal"),
     (["barley"], "Barley"),
     (["corn", "maize", "cornmeal", "polenta", "tortilla"], "Maize"),
-    (["wheat", "flour", "bread", "pasta", "noodle", "couscous", "bulgur", "semolina", "spaghetti", "macaroni"], "Wheat & Rye"),
+    (["wheat", "flour", "bread", "pasta", "noodle", "couscous", "bulgur", "semolina", "spaghetti", "macaroni", "naan", "roti", "chapati", "pita"], "Wheat & Rye"),
     (["potato"], "Potatoes"),
-    (["cassava", "yuca", "tapioca"], "Cassava"),
+    (["cassava", "yuca", "tapioca", "taro", "yam"], "Cassava"),
     # --- sweeteners ---
     (["sugar"], "Cane Sugar"),
     # --- fruit ---
@@ -109,7 +120,7 @@ IMPACT_RULES = [
     # --- vegetables ---
     (["tomato"], "Tomatoes"),
     (["onion", "leek", "shallot"], "Onions & Leeks"),
-    (["carrot", "beet", "turnip", "radish", "parsnip"], "Root Vegetables"),
+    (["carrot", "beet", "turnip", "radish", "parsnip", "daikon"], "Root Vegetables"),
     (["broccoli", "cauliflower", "cabbage", "kale", "brussels", "bok choy", "collard"], "Brassicas"),
     (["pepper", "zucchini", "eggplant", "cucumber", "spinach", "lettuce", "mushroom", "celery", "squash", "pumpkin", "okra", "asparagus", "vegetable"], "Other Vegetables"),
     # --- nuts ---
@@ -168,17 +179,39 @@ PREFERRED_REP = {
     "Beef (beef herd)": "beef", "Lamb & Mutton": "lamb",
 }
 
-# --- 4. illustrative cost + nutrition (FLAGGED — replace with USDA) ----------
-# cost_tier: 1 cheapest .. 4 most expensive
-COST_TIER_BY_ENTITY = {
-    "Beef (beef herd)": 4, "Beef (dairy herd)": 4, "Lamb & Mutton": 4,
-    "Prawns (farmed)": 4, "Fish (farmed)": 3, "Pig Meat": 3, "Poultry Meat": 2,
-    "Cheese": 3, "Eggs": 2, "Tofu": 2, "Other Pulses": 1, "Peas": 1,
-    "Groundnuts": 1, "Milk": 2, "Soy milk": 2, "Rice": 1, "Wheat & Rye": 1,
-    "Maize": 1, "Oatmeal": 1, "Barley": 1, "Potatoes": 1, "Cassava": 1,
-    "Nuts": 3, "Dark Chocolate": 3, "Coffee": 2, "Wine": 3,
+# --- 4. cost (real) + nutrition fallback -------------------------------------
+# Approximate US average RETAIL price in USD per kg, compiled from published
+# USDA ERS (produce) and US BLS Average Price Data (meat/dairy/grains), ~2024.
+# Real, national-average, point-in-time — not a live feed. cost_tier is derived.
+COST_USD_PER_KG_BY_ENTITY = {
+    "Beef (beef herd)": 12.0, "Beef (dairy herd)": 12.0, "Lamb & Mutton": 18.0,
+    "Pig Meat": 8.0, "Poultry Meat": 7.0, "Fish (farmed)": 20.0, "Prawns (farmed)": 22.0,
+    "Eggs": 5.0, "Tofu": 6.5, "Other Pulses": 3.5, "Peas": 4.0, "Groundnuts": 5.5,
+    "Milk": 1.0, "Soy milk": 1.8, "Cheese": 12.0, "Rice": 2.0, "Wheat & Rye": 1.1,
+    "Maize": 1.5, "Oatmeal": 2.5, "Barley": 3.0, "Potatoes": 1.8, "Cassava": 2.2,
+    "Tomatoes": 4.0, "Onions & Leeks": 2.5, "Root Vegetables": 2.0, "Brassicas": 4.0,
+    "Other Vegetables": 4.0, "Bananas": 1.3, "Apples": 3.0, "Citrus Fruit": 3.0,
+    "Berries & Grapes": 7.0, "Other Fruit": 3.5, "Cane Sugar": 1.8, "Beet Sugar": 1.8,
+    "Nuts": 13.0, "Dark Chocolate": 20.0, "Coffee": 13.0, "Wine": 15.0,
 }
-# kcal + protein per 100g (illustrative)
+COST_SOURCE = "USDA ERS / US BLS average retail price (~2024, US)"
+
+
+def cost_tier_from_price(usd_per_kg):
+    """1 cheapest .. 4 most expensive."""
+    if usd_per_kg is None:
+        return None
+    if usd_per_kg < 2.5:
+        return 1
+    if usd_per_kg < 6:
+        return 2
+    if usd_per_kg < 12:
+        return 3
+    return 4
+
+
+# Fallback nutrition (per 100g) for any class the USDA build misses; real values
+# come from build/05_fetch_usda_nutrition.py -> data/raw/usda/nutrition.json.
 NUTRITION_BY_ENTITY = {
     "Beef (beef herd)": {"kcal": 250, "protein_g": 26},
     "Lamb & Mutton": {"kcal": 294, "protein_g": 25},

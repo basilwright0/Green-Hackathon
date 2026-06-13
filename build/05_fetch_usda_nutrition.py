@@ -1,110 +1,122 @@
 """
-Fetch REAL nutrition (kcal / protein / fibre per 100g) from USDA FoodData Central
-for each Poore & Nemecek impact class, and cache to data/raw/usda/nutrition.json.
+Build REAL nutrition (kcal / protein / fibre per 100g) per Poore & Nemecek impact class
+from the USDA National Nutrient Database (SR), hosted on Kaggle. No rate limits, full coverage.
 
-Uses the public FDC API with DEMO_KEY (no personal key needed). DEMO_KEY is rate-limited
-(~30/hour), so swap-critical classes (protein/dairy/grain) are queried FIRST; if the cap is
-hit, the tail keeps whatever is cached and the build falls back to illustrative values.
+Output: data/raw/usda/nutrition.json  { impact_class: {kcal, protein_g, fiber_g, source_desc} }
 
 Run:  .venv\\Scripts\\python.exe build\\05_fetch_usda_nutrition.py
-Re-run later to fill any classes that got rate-limited (results are cached).
 """
-import json, time
+import csv, json
 from pathlib import Path
-import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "raw" / "usda"
-OUT.mkdir(parents=True, exist_ok=True)
-CACHE = OUT / "nutrition.json"
-KEY = "DEMO_KEY"
+SR = ROOT / "data" / "raw" / "usda" / "sr"
+OUT = ROOT / "data" / "raw" / "usda" / "nutrition.json"
+KAGGLE_REF = "haithemhermessi/usda-national-nutrient-database"
 
-# impact class -> FDC search query (ordered: swap-critical first)
-QUERIES = [
-    ("Beef (beef herd)", "beef, ground, raw"),
-    ("Beef (dairy herd)", "beef, ground, raw"),
-    ("Lamb & Mutton", "lamb, ground, raw"),
-    ("Pig Meat", "pork, ground, raw"),
-    ("Poultry Meat", "chicken, broiler, breast, meat only, raw"),
-    ("Fish (farmed)", "salmon, atlantic, farmed, raw"),
-    ("Prawns (farmed)", "shrimp, raw"),
-    ("Eggs", "egg, whole, raw, fresh"),
-    ("Tofu", "tofu, raw, firm"),
-    ("Other Pulses", "lentils, mature seeds, cooked, boiled"),
-    ("Peas", "peas, green, raw"),
-    ("Groundnuts", "peanuts, all types, raw"),
-    ("Milk", "milk, whole, 3.25% milkfat"),
-    ("Soy milk", "soymilk, original, unfortified"),
-    ("Cheese", "cheese, cheddar"),
-    ("Rice", "rice, white, long-grain, cooked"),
-    ("Wheat & Rye", "wheat flour, whole-grain"),
-    ("Maize", "corn, sweet, yellow, raw"),
-    ("Oatmeal", "oats"),
-    ("Barley", "barley, pearled, cooked"),
-    # produce / misc (lower priority)
-    ("Potatoes", "potatoes, flesh and skin, raw"),
-    ("Cassava", "cassava, raw"),
-    ("Tomatoes", "tomatoes, red, ripe, raw"),
-    ("Onions & Leeks", "onions, raw"),
-    ("Root Vegetables", "carrots, raw"),
-    ("Brassicas", "broccoli, raw"),
-    ("Other Vegetables", "peppers, sweet, green, raw"),
-    ("Bananas", "bananas, raw"),
-    ("Apples", "apples, raw, with skin"),
-    ("Citrus Fruit", "oranges, raw"),
-    ("Berries & Grapes", "strawberries, raw"),
-    ("Other Fruit", "mangos, raw"),
-    ("Cane Sugar", "sugars, granulated"),
-    ("Beet Sugar", "sugars, granulated"),
-    ("Nuts", "almonds, raw"),
-    ("Wine", "wine, table, red"),
-    ("Dark Chocolate", "chocolate, dark, 70-85% cacao"),
-    ("Coffee", "coffee, brewed"),
-]
-
-WANT = {"Energy": "kcal", "Protein": "protein_g", "Fiber, total dietary": "fiber_g"}
-
-cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+# impact class -> (must-have terms, nice-to-have terms, avoid terms)
+RULES = {
+    "Beef (beef herd)":  (["beef", "ground", "raw"], [], ["grass-fed", "patty"]),
+    "Beef (dairy herd)": (["beef", "ground", "raw"], [], ["grass-fed", "patty"]),
+    "Lamb & Mutton":     (["lamb", "ground", "raw"], [], []),
+    "Pig Meat":          (["pork", "ground"], ["raw"], ["cooked", "breakfast"]),
+    "Poultry Meat":      (["chicken", "breast"], ["raw", "meat only"], ["cooked", "fried", "skin"]),
+    "Fish (farmed)":     (["salmon"], ["atlantic", "raw", "farmed"], ["smoked", "canned", "cooked"]),
+    "Prawns (farmed)":   (["shrimp"], ["raw"], ["canned", "cooked", "breaded", "imitation"]),
+    "Eggs":              (["egg", "whole", "raw"], ["fresh"], ["dried", "cooked"]),
+    "Tofu":              (["tofu"], ["raw", "firm"], ["fried", "salted", "okara"]),
+    "Other Pulses":      (["lentils", "cooked"], ["boiled"], ["sprouted"]),
+    "Peas":              (["peas", "green", "raw"], [], ["soup", "canned", "split", "frozen"]),
+    "Groundnuts":        (["peanuts", "raw"], ["all types"], ["roasted", "butter", "oil", "boiled"]),
+    "Milk":              (["milk", "whole"], ["3.25%"], ["dry", "chocolate", "goat", "canned", "sheep", "buttermilk", "evaporated"]),
+    "Soy milk":          (["soymilk"], ["original"], ["chocolate"]),
+    "Cheese":            (["cheese", "cheddar"], [], ["low", "spread", "sauce"]),
+    "Rice":              (["rice", "white", "cooked"], ["long-grain"], ["wild", "instant", "fried"]),
+    "Wheat & Rye":       (["wheat", "flour"], ["whole-grain", "whole grain"], ["white", "tortilla"]),
+    "Maize":             (["corn", "sweet", "raw"], ["yellow"], ["canned", "oil", "flour", "meal", "chips"]),
+    "Oatmeal":           (["oats"], [], ["cereal", "cookie", "bread", "instant"]),
+    "Barley":            (["barley", "pearled"], ["cooked", "raw"], ["malt", "flour"]),
+    "Potatoes":          (["potatoes", "raw"], ["flesh and skin"], ["sweet", "chips", "canned", "mashed"]),
+    "Cassava":           (["cassava", "raw"], [], []),
+    "Tomatoes":          (["tomatoes", "red", "raw"], ["ripe"], ["sun-dried", "canned", "sauce", "juice", "paste", "dried"]),
+    "Onions & Leeks":    (["onions", "raw"], [], ["spring", "welsh", "dehydrated", "powder", "rings", "frozen", "young", "canned"]),
+    "Root Vegetables":   (["carrots", "raw"], [], ["canned", "frozen", "juice", "baby"]),
+    "Brassicas":         (["broccoli", "raw"], [], ["frozen", "chinese", "leaves", "raab"]),
+    "Other Vegetables":  (["peppers", "sweet", "green", "raw"], [], ["frozen", "canned", "freeze-dried"]),
+    "Bananas":           (["bananas", "raw"], [], ["dehydrated", "chips"]),
+    "Apples":            (["apples", "raw"], ["with skin"], ["juice", "sauce", "dried", "canned", "frozen"]),
+    "Citrus Fruit":      (["oranges", "raw"], [], ["juice", "mandarin", "peel", "candied"]),
+    "Berries & Grapes":  (["strawberries", "raw"], [], ["frozen", "canned"]),
+    "Other Fruit":       (["mangos", "raw"], [], ["dried", "pickled"]),
+    "Cane Sugar":        (["sugars", "granulated"], [], ["brown", "powder", "invert"]),
+    "Beet Sugar":        (["sugars", "granulated"], [], ["brown", "powder", "invert"]),
+    "Nuts":              (["almonds"], ["raw"], ["roasted", "oil", "blanched", "butter", "milk", "honey"]),
+    "Wine":              (["wine", "table", "red"], [], ["cooking", "dessert"]),
+    "Dark Chocolate":    (["chocolate", "dark"], [], ["milk", "syrup", "pudding", "drink"]),
+    "Coffee":            (["coffee", "brewed"], [], ["instant", "espresso", "substitute", "cream"]),
+}
 
 
-def fetch(query):
-    r = requests.get("https://api.nal.usda.gov/fdc/v1/foods/search",
-                     params={"query": query, "pageSize": 1, "api_key": KEY,
-                             "dataType": ["Foundation", "SR Legacy"]}, timeout=30)
-    if r.status_code == 429:
-        return "RATELIMIT"
-    if r.status_code != 200:
-        return None
-    foods = r.json().get("foods", [])
-    if not foods:
-        return None
-    out = {"fdc_desc": foods[0].get("description")}
-    for n in foods[0].get("foodNutrients", []):
-        nm = n.get("nutrientName")
-        if nm in WANT:
-            if nm == "Energy" and n.get("unitName", "").upper() != "KCAL":
-                continue
-            out[WANT[nm]] = round(n.get("value", 0), 1)
-    return out if "kcal" in out else None
+def ensure_data():
+    if not (SR / "train.csv").exists():
+        SR.mkdir(parents=True, exist_ok=True)
+        from kaggle.api.kaggle_api_extended import KaggleApi
+        api = KaggleApi(); api.authenticate()
+        api.dataset_download_files(KAGGLE_REF, path=str(SR), unzip=True)
 
 
-stopped = False
-for ic, q in QUERIES:
-    if ic in cache:
-        continue
-    if stopped:
-        break
-    res = fetch(q)
-    if res == "RATELIMIT":
-        print("  rate-limited — stopping; re-run later to fill the rest.")
-        stopped = True
-        break
-    if res:
-        cache[ic] = res
-        print(f"  OK   {ic:22} {res.get('fdc_desc','')[:40]:42} {res.get('kcal')}kcal {res.get('protein_g')}g protein")
-    else:
-        print(f"  MISS {ic:22} ({q})")
-    time.sleep(0.6)
+def load_foods():
+    foods = []
+    for fn in ("train.csv", "test.csv"):
+        p = SR / fn
+        if not p.exists():
+            continue
+        with open(p, encoding="utf-8", errors="replace") as fh:
+            for r in csv.DictReader(fh):
+                try:
+                    foods.append({
+                        "desc": r["Descrip"], "low": r["Descrip"].lower(),
+                        "kcal": float(r["Energy_kcal"]) if r["Energy_kcal"] else None,
+                        "protein_g": float(r["Protein_g"]) if r["Protein_g"] else None,
+                        "fiber_g": float(r["Fiber_g"]) if r["Fiber_g"] else None,
+                    })
+                except (KeyError, ValueError):
+                    pass
+    return foods
 
-CACHE.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
-print(f"\ncached {len(cache)}/{len(QUERIES)} impact classes -> {CACHE.relative_to(ROOT)}")
+
+def best_match(foods, must, nice, avoid):
+    best, best_score = None, -1
+    for f in foods:
+        low = f["low"]
+        if not all(t in low for t in must):
+            continue
+        if any(t in low for t in avoid):
+            continue
+        if f["kcal"] is None:
+            continue
+        score = sum(t in low for t in nice) * 10 - len(low) / 100.0  # prefer matches, then generic/short
+        if score > best_score:
+            best, best_score = f, score
+    return best
+
+
+def main():
+    ensure_data()
+    foods = load_foods()
+    print(f"loaded {len(foods)} USDA SR foods")
+    out = {}
+    for ic, (must, nice, avoid) in RULES.items():
+        m = best_match(foods, must, nice, avoid)
+        if m:
+            out[ic] = {"kcal": round(m["kcal"], 1), "protein_g": round(m["protein_g"] or 0, 1),
+                       "fiber_g": round(m["fiber_g"] or 0, 1), "source_desc": m["desc"]}
+            print(f"  OK   {ic:20} {m['desc'][:46]:48} {out[ic]['kcal']}kcal {out[ic]['protein_g']}g")
+        else:
+            print(f"  MISS {ic:20} ({' '.join(must)})")
+    OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"\nwrote {len(out)}/{len(RULES)} classes -> {OUT.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

@@ -6,10 +6,10 @@ _Last updated: 2026-06-13. Architecture decided: **client-side only** — so the
 
 > **Build environment: ready ✅** A Python 3.13 virtualenv (`.venv/`) is set up with all build-time libraries installed and smoke-tested (the ingredient parser correctly extracts name/qty/unit). Reproduce with `python -m venv .venv` then `.venv\Scripts\python.exe -m pip install -r requirements.txt`. See [requirements.txt](requirements.txt). Note: `kaggle` needs your own API token before it can download the Kaggle-hosted sets.
 
-> **Build status: COMPLETE ✅ (v1)** — the full pipeline runs and the browser dataset is built + tested (**22/22 checks pass**).
-> Run order: `build/01_build_vocabulary.py` → `build/02_build_dataset.py` → `build/03_test_dataset.py` (curated mappings live in `build/refdata.py`).
+> **Build status: COMPLETE ✅ (v2)** — the full pipeline runs and the browser dataset is built + tested (**22/22 checks pass**).
+> Run order: `01_build_vocabulary.py` → `05_fetch_usda_nutrition.py` → `02_build_dataset.py` → `03_test_dataset.py` → `04_export_web.py` (curated mappings live in `build/refdata.py`).
 >
-> **Output:** [`data/dist/green_recipe_dataset.json.gz`](data/dist/green_recipe_dataset.json.gz) — **839 ingredients, 44 KB gzipped** (budget ≤ 2 MB). 553 have real impact data; 383 have substitutes. Human-review copy: [`data/processed/canonical_ingredients.csv`](data/processed/canonical_ingredients.csv).
+> **Output:** [`data/dist/green_recipe_dataset.json.gz`](data/dist/green_recipe_dataset.json.gz) — **1,030 ingredients, 59 KB gzipped** (budget ≤ 2 MB). 619 have real impact data + real USDA nutrition; 387 have substitutes. Human-review copy: [`data/processed/canonical_ingredients.csv`](data/processed/canonical_ingredients.csv).
 > Example output: `beef → tofu (−96.8% GHG), lentils (−98.2%), eggs (−95.3%), chicken …` · `rice → barley (−73.5%), wheat, corn` · `milk → soy milk (−68.9%)`.
 >
 > **Real data used:** impacts = Poore & Nemecek 2018 via OWID (GHG / land / water / eutrophication, 38 classes, CC-BY) · categories = FlavorGraph · cuisine frequencies = What's Cooking.
@@ -17,8 +17,11 @@ _Last updated: 2026-06-13. Architecture decided: **client-side only** — so the
 > **Honest deviations from the original plan (state these to judges):**
 > - **FlavorGraph flavor-fit IS wired in — from the real graph, not the pickle.** The precomputed embeddings ship only as a `.pkl`, and unpickling an externally-downloaded file is a code-execution risk (correctly blocked). So flavor-fit is computed from FlavorGraph's **plain-CSV graph** (`nodes_191120.csv` + `edges_191120.csv`, Apache-2.0): cosine over each ingredient's neighbourhood of **shared flavour compounds + co-occurrence**. 647/839 ingredients map to FlavorGraph nodes; the rest fall back to recipe co-occurrence (`fit_src` records which). The app shows a flavour-match score and can sort alternatives by it. _Example: beef's closest flavour match is **chicken** (0.47), while the greenest are tofu/peas/lentils._
 > - **Oils/fats and butter are not impact-ranked** — the OWID-38 subset has no oil class, so they're left unmapped rather than guessed.
-> - **`cost_tier` and `nutrition` are illustrative placeholders** (flagged in the data) — replace with USDA Purchase-to-Plate + FoodData Central.
+> - **Nutrition is now real USDA** — kcal/protein/fibre per 100g from the USDA National Nutrient Database (SR), fetched per impact class by `build/05_fetch_usda_nutrition.py`. (The live FDC API works with `DEMO_KEY` but its real hourly cap is too low for a full pull, so the build uses the Kaggle-hosted SR table.)
+> - **Cost is real published US retail price** (USD/kg) compiled from USDA ERS (produce) + US BLS Average Price Data (meat/dairy/grains), ~2024 — national-average, point-in-time, not a live feed. `cost_tier` is derived from it. Both surfaced in the UI (e.g. beef 21 g protein · 131 kcal · ~$12/kg; tofu 16 g · 145 kcal · ~$6.5/kg).
 > - **Pesticides excluded** (no clean per-ingredient source), as planned.
+>
+> **Coverage (v2):** per-cuisine ingredient coverage is now **88–96%** (was 80–89%) after deepening the per-cuisine vocabulary and adding non-Western mappings (dal→lentils, paneer→cheese, basmati→rice, bok choy/daikon/taro, edamame, naan/roti…). Non-Western cuisines are now the *best* covered (Indian 94.8%, Moroccan 95.7%, Thai 94.5%).
 
 ## Output schema (for the web app)
 
@@ -34,7 +37,10 @@ The client loads one gzipped JSON. Shape:
       "impact_class": "Beef (beef herd)",
       "impact": { "ghg": 99.48, "land": 326.2, "water": 1451.2, "eutroph": 365.3 },
       "impact_source": "Poore & Nemecek 2018 (OWID)",
-      "low_impact": false, "cost_tier": 4, "nutrition": { "kcal": 250, "protein_g": 26 },
+      "low_impact": false,
+      "cost_usd_per_kg": 12.0, "cost_tier": 4, "cost_source": "USDA ERS / US BLS average retail (~2024, US)",
+      "nutrition": { "kcal": 131, "protein_g": 21.4, "fiber_g": 0, "source_desc": "Beef, ground, 95% lean..." },
+      "nutrition_source": "USDA SR",
       "cuisines": ["southern_us", "british", ...],
       "substitutes": [
         { "id": "tofu", "name": "tofu", "impact_class": "Tofu",

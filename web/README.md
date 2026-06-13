@@ -33,12 +33,18 @@ alternatives ordered most-eco-friendly first.
 3. Clicking an ingredient reveals its precomputed `substitutes`. A **sort toggle** orders them by
    overall greenness (default) or by **FlavorGraph flavour match**; each shows a flavour-match bar.
 4. A cuisine selector tags alternatives that are common in the chosen cuisine.
+5. **Quantity-aware totals:** amounts are parsed (g, kg, oz, lb, cups, tbsp, cloves…) so the summary
+   shows the whole-recipe footprint and what the greenest swaps would save. Set **Servings** for
+   per-serving figures.
+6. Real **USDA nutrition** (kcal / protein per 100g) and **USDA-ERS/BLS cost** (USD/kg) are shown on
+   each ingredient and each alternative — the health & cost co-benefits.
 
 ## Regenerating the dataset
 The bundle comes from the build pipeline (see [../DATASET_BUILD.md](../DATASET_BUILD.md)):
 ```
-.venv\Scripts\python.exe build\02_build_dataset.py   # rebuild dataset
-.venv\Scripts\python.exe build\04_export_web.py      # refresh web/dataset.js
+.venv\Scripts\python.exe build\05_fetch_usda_nutrition.py  # real USDA nutrition (cached)
+.venv\Scripts\python.exe build\02_build_dataset.py         # rebuild dataset
+.venv\Scripts\python.exe build\04_export_web.py            # refresh web/dataset.js
 ```
 
 ## Link import
@@ -46,9 +52,11 @@ Demo scope: **AllRecipes.com**. It reads the page's schema.org `recipeIngredient
 public CORS proxy. This is best-effort (proxies/recipe sites can block it) — if it fails, the
 app tells the user to paste instead. Pasting always works.
 
-## Known limits (v1)
+## Known limits (v2)
 - Oils/fats not impact-ranked (no class in the source data); shown as "no data".
-- Cost/nutrition tags are illustrative placeholders.
 - Ingredient matching is English-only for now.
-- Flavour-fit uses the real FlavorGraph graph for 647/839 ingredients; the rest fall back to
-  recipe co-occurrence (each swap records its `fit_src`).
+- Flavour-fit uses the real FlavorGraph graph where an ingredient maps to its nodes (most common
+  ones); the rest fall back to recipe co-occurrence (each swap records its `fit_src`).
+- Quantity → grams uses approximate densities (volume ≈ 1 g/ml; a counted item with no unit ≈ 100 g),
+  so whole-recipe totals are estimates, not lab figures.
+- Cost is US national-average retail (~2024), point-in-time; nutrition is USDA SR per 100g.
